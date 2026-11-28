@@ -1,14 +1,19 @@
+import type { ProjectCardType } from "../../../types/projectcard";
 import ProjectCard from "../../ui/homepage/projectcard";
 
 type SelectedProjectsProps = {
   description: string;
+  projects: ProjectCardType[];
 };
 
 export default function SelectedProjects({
   description,
+  projects,
 }: SelectedProjectsProps) {
   return (
-    <section className="w-full flex flex-col gap-8">
+    <section
+      className={`${projects.length == 0 && "hidden"} w-full flex flex-col gap-8`}
+    >
       <div className="flex flex-col gap-4">
         <h1 className="font-quicksand font-bold text-4xl text-text-primary">
           Selected projects
@@ -18,44 +23,18 @@ export default function SelectedProjects({
         </p>
       </div>
       <div className="grid grid-cols-2 gap-x-8 gap-y-8">
-        <ProjectCard
-          name="SwiftServe"
-          thumbnail="https://dummyimage.com/625x384/000/fff.png"
-          domain="Distributed Systems"
-          overview="A distributed file server, with a Python port alongside the Java original."
-          sourceCodeUrl="https://www.google.com"
-        />
-        <ProjectCard
-          name="SwiftServe"
-          thumbnail="https://dummyimage.com/625x384/000/fff.png"
-          domain="Distributed Systems"
-          overview="A distributed file server, with a Python port alongside the Java original."
-          sourceCodeUrl="https://www.google.com"
-          deploymentUrl="https://www.google.com"
-        />
-        <ProjectCard
-          name="SwiftServe"
-          thumbnail="https://dummyimage.com/625x384/000/fff.png"
-          domain="Distributed Systems"
-          overview="A distributed file server, with a Python port alongside the Java original."
-          sourceCodeUrl="https://www.google.com"
-          deploymentUrl="https://www.google.com"
-          caseStudiesUrl="https://github.com/BiltuDas1"
-        />
-        <ProjectCard
-          name="SwiftServe"
-          thumbnail="https://dummyimage.com/625x384/000/fff.png"
-          domain="Distributed Systems"
-          overview="A distributed file server, with a Python port alongside the Java original."
-          sourceCodeUrl="https://www.google.com"
-        />
-        <ProjectCard
-          name="SwiftServe"
-          thumbnail="https://dummyimage.com/625x384/000/fff.png"
-          domain="Distributed Systems"
-          overview="A distributed file server, with a Python port alongside the Java original."
-          sourceCodeUrl="https://www.google.com"
-        />
+        {projects.map((project, index) => (
+          <ProjectCard
+            name={project.name}
+            thumbnail={project.thumbnail}
+            domain={project.domain}
+            overview={project.overview}
+            caseStudiesUrl={project.caseStudiesUrl}
+            deploymentUrl={project.deploymentUrl}
+            sourceCodeUrl={project.sourceCodeUrl}
+            key={index}
+          />
+        ))}
       </div>
       <div className="flex flex-row justify-center">
         <button className="h-12 w-33 font-quicksand font-bold text-lg border border-secondary-light rounded-sm">

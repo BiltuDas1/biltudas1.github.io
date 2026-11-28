@@ -40,4 +40,23 @@ export const experiences = pgTable("experiences", {
     .generatedByDefaultAsIdentity()
     .notNull()
     .unique(),
+  updatedAt: timestamp("updated_at").defaultNow().notNull(),
+});
+
+export const projects = pgTable("projects", {
+  id: uuid("id")
+    .primaryKey()
+    .$defaultFn(() => uuidv7()),
+  name: varchar("name", { length: 255 }).notNull(),
+  domain: text("domain").notNull(),
+  overview: text("overview").notNull(),
+  thumbnail_url: text("thumbnail_url").notNull(),
+  case_studies_url: text("case_studies_url"),
+  deployment_url: text("deployment_url"),
+  source_code_url: text("source_code_url"),
+  display_order: integer("display_order")
+    .generatedByDefaultAsIdentity()
+    .notNull()
+    .unique(),
+  updatedAt: timestamp("updated_at").defaultNow().notNull(),
 });
