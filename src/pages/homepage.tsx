@@ -1,6 +1,6 @@
 import type { Route } from "./+types/homepage";
 import { getDb } from "../lib/db.server";
-import { experiences, explorations, settings } from "../db/schema";
+import { experiences, explorations, settings, projects } from "../db/schema";
 import Navbar from "../components/layout/navbar";
 import bgImg from "../assets/img/hero-img.webp";
 import Hero from "../components/sections/homepage/hero";
@@ -11,6 +11,7 @@ import Contact from "../components/sections/homepage/contact";
 import type { ExplorationCardType } from "../types/explorationcard";
 import type { ExperienceCardType } from "../types/experiencecard";
 import { desc } from "drizzle-orm";
+import type { ProjectCardType } from "../types/projectcard";
 
 export function meta({ loaderData }: Route.MetaArgs) {
   const settings = loaderData.settings;
@@ -40,6 +41,20 @@ export async function loader() {
     settings_resp.map(({ key, value }) => [key, value]),
   );
 
+  // Collect Projects
+  const projectsMap: ProjectCardType[] = await db
+    .select({
+      name: projects.name,
+      domain: projects.domain,
+      overview: projects.overview,
+      thumbnail: projects.thumbnail_url,
+      caseStudiesUrl: projects.case_studies_url,
+      deploymentUrl: projects.deployment_url,
+      sourceCodeUrl: projects.source_code_url,
+    })
+    .from(projects)
+    .orderBy(desc(projects.display_order), desc(projects.id));
+
   // Collect Explorations
   const explorationsMap: ExplorationCardType[] = await db
     .select({
@@ -66,6 +81,7 @@ export async function loader() {
     settings: settingsMap,
     explorations: explorationsMap,
     experiences: experiencesMap,
+    projects: projectsMap,
   };
 }
 
@@ -93,7 +109,10 @@ export default function Homepage({ loaderData }: Route.ComponentProps) {
         <div className="max-w-full h-full mb-30">
           <Hero heading={hero_heading} description={hero_description} />
         </div>
-        <SelectedProjects description={projects_description} />
+        <SelectedProjects
+          description={projects_description}
+          projects={loaderData.projects}
+        />
         <Explorations
           description={explorations_description}
           cards={exploration_cards}
