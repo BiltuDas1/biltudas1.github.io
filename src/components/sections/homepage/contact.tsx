@@ -14,7 +14,19 @@ export default function Contact() {
           <p className="mr-auto text-base text-text-ternary select-none">
             E-mail
           </p>
-          <p className="text-lg text-text-primary">xxx@example.com</p>
+          <p className="text-lg text-text-primary">hello@biswajitdas.in</p>
+          <button className="bg-primary-blue w-11 h-11 rounded-lg flex flex-row justify-center items-center select-none">
+            <ArrowRight size={24} className="text-white" />
+          </button>
+        </div>
+        <div
+          className="w-full py-6 px-8 flex flex-row gap-7 border-2 border-text-ternary rounded-xl items-center"
+          data-nosnippet
+        >
+          <p className="mr-auto text-base text-text-ternary select-none">
+            Phone
+          </p>
+          <p className="text-lg text-text-primary blur-xs">+91 00000 00000</p>
           <button className="bg-primary-blue w-11 h-11 rounded-lg flex flex-row justify-center items-center select-none">
             <ArrowRight size={24} className="text-white" />
           </button>
