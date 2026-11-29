@@ -1,6 +1,12 @@
 import type { Route } from "./+types/homepage";
 import { getDb } from "../lib/db.server";
-import { experiences, explorations, settings, projects } from "../db/schema";
+import {
+  experiences,
+  explorations,
+  settings,
+  projects,
+  navbar,
+} from "../db/schema";
 import Navbar from "../components/layout/navbar";
 import bgImg from "../assets/img/hero-img.webp";
 import Hero from "../components/sections/homepage/hero";
@@ -10,8 +16,9 @@ import Experience from "../components/sections/homepage/experience";
 import Contact from "../components/sections/homepage/contact";
 import type { ExplorationCardType } from "../types/explorationcard";
 import type { ExperienceCardType } from "../types/experiencecard";
-import { desc } from "drizzle-orm";
+import { asc, desc } from "drizzle-orm";
 import type { ProjectCardType } from "../types/projectcard";
+import type { NavbarItemType } from "../types/navbaritem";
 
 export function meta({ loaderData }: Route.MetaArgs) {
   const settings = loaderData.settings;
@@ -41,6 +48,16 @@ export async function loader() {
     settings_resp.map(({ key, value }) => [key, value]),
   );
 
+  // Collect Navbar details
+  const navbarMap: NavbarItemType[] = await db
+    .select({
+      text: navbar.text,
+      url: navbar.url,
+      disabled: navbar.isDisabled,
+    })
+    .from(navbar)
+    .orderBy(asc(navbar.display_order), desc(navbar.id));
+
   // Collect Projects
   const projectsMap: ProjectCardType[] = await db
     .select({
@@ -53,7 +70,7 @@ export async function loader() {
       sourceCodeUrl: projects.source_code_url,
     })
     .from(projects)
-    .orderBy(desc(projects.display_order), desc(projects.id));
+    .orderBy(asc(projects.display_order), desc(projects.id));
 
   // Collect Explorations
   const explorationsMap: ExplorationCardType[] = await db
@@ -63,7 +80,7 @@ export async function loader() {
       reference_url: explorations.reference_url,
     })
     .from(explorations)
-    .orderBy(desc(explorations.display_order), desc(explorations.id));
+    .orderBy(asc(explorations.display_order), desc(explorations.id));
 
   // Collect Experiences
   const experiencesMap: ExperienceCardType[] = await db
@@ -76,13 +93,14 @@ export async function loader() {
       work_summary: experiences.work_summary,
     })
     .from(experiences)
-    .orderBy(desc(experiences.display_order), desc(experiences.id));
+    .orderBy(asc(experiences.display_order), desc(experiences.id));
 
   return {
     settings: settingsMap,
     explorations: explorationsMap,
     experiences: experiencesMap,
     projects: projectsMap,
+    navbar: navbarMap,
   };
 }
 
@@ -96,6 +114,8 @@ export default function Homepage({ loaderData }: Route.ComponentProps) {
   const explorations_description = settings["explorations_description"];
   const exploration_cards = loaderData.explorations;
   const experience_cards = loaderData.experiences;
+  const projects_list = loaderData.projects;
+  const navbar_records = loaderData.navbar;
 
   return (
     <div className="w-full bg-background relative z-0">
@@ -104,7 +124,7 @@ export default function Homepage({ loaderData }: Route.ComponentProps) {
       </div>
 
       <header className="relative z-2 px-30">
-        <Navbar name={name} showResume />
+        <Navbar name={name} items={navbar_records} showResume />
       </header>
       <main className="w-full relative z-2 px-30 flex flex-col gap-10">
         <div className="max-w-full h-full mb-30">
@@ -112,7 +132,7 @@ export default function Homepage({ loaderData }: Route.ComponentProps) {
         </div>
         <SelectedProjects
           description={projects_description}
-          projects={loaderData.projects}
+          projects={projects_list}
         />
         <Explorations
           description={explorations_description}

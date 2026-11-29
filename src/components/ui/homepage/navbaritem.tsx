@@ -1,0 +1,27 @@
+type NavbarItemProps = {
+  text: string;
+  url?: string | null;
+  disabled?: boolean;
+};
+
+export default function NavbarItem({
+  text,
+  url,
+  disabled = false,
+}: NavbarItemProps) {
+  return (
+    <a
+      className={
+        disabled
+          ? "line-through decoration-double opacity-50 cursor-not-allowed"
+          : ""
+      }
+      aria-disabled={disabled}
+      tabIndex={disabled ? -1 : 0}
+      href={!disabled ? url || undefined : undefined}
+      rel="noopener"
+    >
+      {text}
+    </a>
+  );
+}

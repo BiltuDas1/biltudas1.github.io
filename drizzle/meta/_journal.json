@@ -43,6 +43,13 @@
       "when": 1795938214791,
       "tag": "0005_quiet_vulcan",
       "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1795944177212,
+      "tag": "0006_sweet_kulan_gath",
+      "breakpoints": true
     }
   ]
 }
