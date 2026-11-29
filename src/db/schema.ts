@@ -6,6 +6,7 @@ import {
   uuid,
   date,
   integer,
+  boolean,
 } from "drizzle-orm/pg-core";
 import { v7 as uuidv7 } from "uuid";
 
@@ -59,6 +60,20 @@ export const projects = pgTable("projects", {
   case_studies_url: text("case_studies_url"),
   deployment_url: text("deployment_url"),
   source_code_url: text("source_code_url"),
+  display_order: integer("display_order")
+    .generatedByDefaultAsIdentity()
+    .notNull()
+    .unique(),
+  updatedAt: timestamp("updated_at").defaultNow().notNull(),
+});
+
+export const navbar = pgTable("navbar", {
+  id: uuid("id")
+    .primaryKey()
+    .$defaultFn(() => uuidv7()),
+  text: varchar("text", { length: 255 }).notNull(),
+  url: text("url"),
+  isDisabled: boolean("is_disabled").notNull().default(false),
   display_order: integer("display_order")
     .generatedByDefaultAsIdentity()
     .notNull()

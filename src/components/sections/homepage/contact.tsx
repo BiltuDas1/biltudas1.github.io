@@ -26,7 +26,9 @@ export default function Contact() {
           <p className="mr-auto text-base text-text-ternary select-none">
             Phone
           </p>
-          <p className="text-lg text-text-primary blur-xs">+91 00000 00000</p>
+          <p className="text-lg text-text-primary blur-xs select-none">
+            +91 00000 00000
+          </p>
           <button className="bg-primary-blue w-11 h-11 rounded-lg flex flex-row justify-center items-center select-none">
             <ArrowRight size={24} className="text-white" />
           </button>
