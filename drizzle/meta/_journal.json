@@ -50,6 +50,13 @@
       "when": 1795944177212,
       "tag": "0006_sweet_kulan_gath",
       "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1795965220580,
+      "tag": "0007_fancy_switch",
+      "breakpoints": true
     }
   ]
 }

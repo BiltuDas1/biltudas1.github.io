@@ -80,3 +80,17 @@ export const navbar = pgTable("navbar", {
     .unique(),
   updatedAt: timestamp("updated_at").defaultNow().notNull(),
 });
+
+export const externalSites = pgTable("external_sites", {
+  id: uuid("id")
+    .primaryKey()
+    .$defaultFn(() => uuidv7()),
+  captionText: varchar("caption_text", { length: 255 }).notNull(),
+  previewText: varchar("preview_text", { length: 255 }).notNull(),
+  url: text("url").notNull(),
+  display_order: integer("display_order")
+    .generatedByDefaultAsIdentity()
+    .notNull()
+    .unique(),
+  updatedAt: timestamp("updated_at").defaultNow().notNull(),
+});
