@@ -82,9 +82,7 @@
         "experiences_display_order_unique": {
           "name": "experiences_display_order_unique",
           "nullsNotDistinct": false,
-          "columns": [
-            "display_order"
-          ]
+          "columns": ["display_order"]
         }
       },
       "policies": {},
@@ -213,9 +211,7 @@
         "projects_display_order_unique": {
           "name": "projects_display_order_unique",
           "nullsNotDistinct": false,
-          "columns": [
-            "display_order"
-          ]
+          "columns": ["display_order"]
         }
       },
       "policies": {},

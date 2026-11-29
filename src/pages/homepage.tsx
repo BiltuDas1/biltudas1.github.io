@@ -60,9 +60,10 @@ export async function loader() {
     .select({
       title: explorations.name,
       description: explorations.description,
+      reference_url: explorations.reference_url,
     })
     .from(explorations)
-    .orderBy(desc(explorations.updatedAt), desc(explorations.id));
+    .orderBy(desc(explorations.display_order), desc(explorations.id));
 
   // Collect Experiences
   const experiencesMap: ExperienceCardType[] = await db

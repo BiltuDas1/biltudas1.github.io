@@ -21,6 +21,11 @@ export const explorations = pgTable("explorations", {
     .$defaultFn(() => uuidv7()),
   name: varchar("name", { length: 255 }).notNull(),
   description: text("description").notNull(),
+  reference_url: text("reference_url").notNull(),
+  display_order: integer("display_order")
+    .generatedByDefaultAsIdentity()
+    .notNull()
+    .unique(),
   updatedAt: timestamp("updated_at").defaultNow().notNull(),
 });
 
