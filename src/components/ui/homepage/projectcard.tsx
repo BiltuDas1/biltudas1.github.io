@@ -57,6 +57,7 @@ export default function ProjectCard({
               className={`hover:text-accent-light hover:decoration-accent-light underline underline-offset-2 cursor-pointer ${!caseStudiesUrl && "hidden"}`}
               href={caseStudiesUrl || "javascript:;"}
               target="_blank"
+              rel="noopener"
             >
               View Case Studies
             </a>
@@ -64,6 +65,7 @@ export default function ProjectCard({
               className={`hover:text-accent-light hover:decoration-accent-light underline underline-offset-2 cursor-pointer ${!deploymentUrl && "hidden"}`}
               href={deploymentUrl || "javascript:;"}
               target="_blank"
+              rel="noopener"
             >
               See Deployments
             </a>
@@ -71,6 +73,7 @@ export default function ProjectCard({
               className={`hover:text-accent-light hover:decoration-accent-light underline underline-offset-2 cursor-pointer ${!sourceCodeUrl && "hidden"}`}
               href={sourceCodeUrl || "javascript:;"}
               target="_blank"
+              rel="noopener"
             >
               Source Code
             </a>

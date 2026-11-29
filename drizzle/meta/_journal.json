@@ -36,6 +36,13 @@
       "when": 1795889023611,
       "tag": "0004_skinny_susan_delgado",
       "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1795938214791,
+      "tag": "0005_quiet_vulcan",
+      "breakpoints": true
     }
   ]
 }

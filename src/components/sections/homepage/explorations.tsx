@@ -27,6 +27,7 @@ export default function Explorations({
           <ExplorationCard
             title={card.title}
             description={card.description}
+            url={card.reference_url}
             key={index}
           />
         ))}
