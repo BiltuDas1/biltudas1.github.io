@@ -6,6 +6,7 @@ import {
   settings,
   projects,
   navbar,
+  externalSites,
 } from "../db/schema";
 import Navbar from "../components/layout/navbar";
 import bgImg from "../assets/img/hero-img.webp";
@@ -19,6 +20,7 @@ import type { ExperienceCardType } from "../types/experiencecard";
 import { asc, desc } from "drizzle-orm";
 import type { ProjectCardType } from "../types/projectcard";
 import type { NavbarItemType } from "../types/navbaritem";
+import type { ContactCardType } from "../types/contactcard";
 
 export function meta({ loaderData }: Route.MetaArgs) {
   const settings = loaderData.settings;
@@ -95,12 +97,23 @@ export async function loader() {
     .from(experiences)
     .orderBy(asc(experiences.display_order), desc(experiences.id));
 
+  // Collect Contact Informations
+  const contactMap: ContactCardType[] = await db
+    .select({
+      captionText: externalSites.captionText,
+      previewText: externalSites.previewText,
+      url: externalSites.url,
+    })
+    .from(externalSites)
+    .orderBy(asc(externalSites.display_order), desc(externalSites.id));
+
   return {
     settings: settingsMap,
     explorations: explorationsMap,
     experiences: experiencesMap,
     projects: projectsMap,
     navbar: navbarMap,
+    contact: contactMap,
   };
 }
 
@@ -116,6 +129,7 @@ export default function Homepage({ loaderData }: Route.ComponentProps) {
   const experience_cards = loaderData.experiences;
   const projects_list = loaderData.projects;
   const navbar_records = loaderData.navbar;
+  const contact_records = loaderData.contact;
 
   return (
     <div className="w-full bg-background relative z-0">
@@ -139,7 +153,7 @@ export default function Homepage({ loaderData }: Route.ComponentProps) {
           cards={exploration_cards}
         />
         <Experience cards={experience_cards} />
-        <Contact />
+        <Contact list={contact_records} />
       </main>
       <footer className="w-full relative z-2 px-30 select-none">
         <p className="font-saira font-normal text-base text-text-ternary text-center py-6">
