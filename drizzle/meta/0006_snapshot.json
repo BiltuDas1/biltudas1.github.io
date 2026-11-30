@@ -82,9 +82,7 @@
         "experiences_display_order_unique": {
           "name": "experiences_display_order_unique",
           "nullsNotDistinct": false,
-          "columns": [
-            "display_order"
-          ]
+          "columns": ["display_order"]
         }
       },
       "policies": {},
@@ -151,9 +149,7 @@
         "explorations_display_order_unique": {
           "name": "explorations_display_order_unique",
           "nullsNotDistinct": false,
-          "columns": [
-            "display_order"
-          ]
+          "columns": ["display_order"]
         }
       },
       "policies": {},
@@ -221,9 +217,7 @@
         "navbar_display_order_unique": {
           "name": "navbar_display_order_unique",
           "nullsNotDistinct": false,
-          "columns": [
-            "display_order"
-          ]
+          "columns": ["display_order"]
         }
       },
       "policies": {},
@@ -314,9 +308,7 @@
         "projects_display_order_unique": {
           "name": "projects_display_order_unique",
           "nullsNotDistinct": false,
-          "columns": [
-            "display_order"
-          ]
+          "columns": ["display_order"]
         }
       },
       "policies": {},

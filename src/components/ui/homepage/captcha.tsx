@@ -4,7 +4,7 @@ import { useRef } from "react";
 type CaptchaProps = {
   siteKey: string;
   action: string;
-  showCaptchaFunc: (value: boolean) => void;
+  onUserExit: () => void;
   onSuccess: (token: string) => void;
   onError?: (error: string) => void;
   onExpire?: (token: string) => void;
@@ -15,7 +15,7 @@ type CaptchaProps = {
 export function Captcha({
   siteKey,
   action,
-  showCaptchaFunc,
+  onUserExit,
   onSuccess,
   onError,
   onExpire,
@@ -27,7 +27,7 @@ export function Captcha({
   return (
     <div
       className="fixed top-0 left-0 w-screen h-screen bg-text-primary/70 flex justify-center items-center z-20"
-      onClick={() => showCaptchaFunc(false)}
+      onClick={onUserExit}
     >
       <div
         className="bg-white p-4 flex flex-col items-center select-none"
