@@ -130,6 +130,11 @@ export default function Homepage({ loaderData }: Route.ComponentProps) {
   const projects_list = loaderData.projects;
   const navbar_records = loaderData.navbar;
   const contact_records = loaderData.contact;
+  const phone_number_api = settings["phone_reveal_api"];
+  const captcha_sitekey = settings["captcha_site_key"];
+
+  console.log(phone_number_api);
+  console.log(captcha_sitekey);
 
   return (
     <div className="w-full bg-background relative z-0">
@@ -153,7 +158,11 @@ export default function Homepage({ loaderData }: Route.ComponentProps) {
           cards={exploration_cards}
         />
         <Experience cards={experience_cards} />
-        <Contact list={contact_records} />
+        <Contact
+          phoneNumberAPI={phone_number_api}
+          siteKey={captcha_sitekey}
+          list={contact_records}
+        />
       </main>
       <footer className="w-full relative z-2 px-30 select-none">
         <p className="font-saira font-normal text-base text-text-ternary text-center py-6">
