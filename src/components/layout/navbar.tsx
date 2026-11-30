@@ -3,6 +3,7 @@ import NavbarItem from "../ui/homepage/navbaritem";
 
 type NavbarProps = {
   name: string;
+  resumeUrl: string;
   items: NavbarItemType[];
   showResume?: boolean;
 };
@@ -10,6 +11,7 @@ type NavbarProps = {
 export default function Navbar({
   name,
   items,
+  resumeUrl,
   showResume = false,
 }: NavbarProps) {
   return (
@@ -27,11 +29,14 @@ export default function Navbar({
           />
         ))}
       </div>
-      <p
+      <a
         className={`font-saira font-bold text-lg text-white ${!showResume && "hidden"}`}
+        rel="noopener"
+        href={resumeUrl.length ? resumeUrl : undefined}
+        target="_blank"
       >
         Resume
-      </p>
+      </a>
     </nav>
   );
 }
