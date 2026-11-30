@@ -76,10 +76,13 @@ export default function Contact({
           <Captcha
             siteKey={siteKey}
             action="phone_number_reveal"
-            showCaptchaFunc={setShowCaptcha}
+            onUserExit={() => {
+              setShowCaptcha(false);
+              setisLoading(false);
+            }}
             onSuccess={(token) => {
               axios
-                .post(`${phoneNumberAPI}/verify`, { token })
+                .post(`${phoneNumberAPI}/getPhoneNumber`, { token })
                 .then((response) => {
                   setPhone(response?.data?.data?.phone ?? null);
                 })

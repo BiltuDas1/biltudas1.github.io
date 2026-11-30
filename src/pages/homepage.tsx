@@ -133,9 +133,6 @@ export default function Homepage({ loaderData }: Route.ComponentProps) {
   const phone_number_api = settings["phone_reveal_api"];
   const captcha_sitekey = settings["captcha_site_key"];
 
-  console.log(phone_number_api);
-  console.log(captcha_sitekey);
-
   return (
     <div className="w-full bg-background relative z-0">
       <div className="absolute inset-0 z-1 pointer-events-none flex flex-row justify-end">
@@ -159,7 +156,7 @@ export default function Homepage({ loaderData }: Route.ComponentProps) {
         />
         <Experience cards={experience_cards} />
         <Contact
-          phoneNumberAPI={phone_number_api}
+          phoneNumberAPI={phone_number_api.replace(/\/+$/, "")}
           siteKey={captcha_sitekey}
           list={contact_records}
         />
