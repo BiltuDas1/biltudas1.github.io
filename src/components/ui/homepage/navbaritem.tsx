@@ -14,7 +14,7 @@ export default function NavbarItem({
       className={
         disabled
           ? "line-through decoration-double opacity-50 cursor-not-allowed"
-          : ""
+          : "cursor-pointer hover:text-primary-orange hover:font-medium"
       }
       aria-disabled={disabled}
       tabIndex={disabled ? -1 : 0}

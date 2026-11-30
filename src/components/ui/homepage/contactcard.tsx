@@ -18,7 +18,7 @@ export default function ContactCard({
       </p>
       <p className="text-lg text-text-primary">{previewText}</p>
       <a
-        className="bg-primary-blue w-11 h-11 rounded-lg flex flex-row justify-center items-center select-none"
+        className="bg-primary-blue w-11 h-11 rounded-lg flex flex-row justify-center items-center select-none hover:bg-primary-blue/90"
         target="_blank"
         href={url}
         rel="noopener"

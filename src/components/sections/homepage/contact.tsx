@@ -159,7 +159,7 @@ export default function Contact({
                         : (error ?? "+91 00000 00000")}
                     </p>
                     <a
-                      className={`${phone && !isLoading ? "bg-primary-blue" : error && !isLoading ? "bg-primary-red" : "bg-primary-orange"} w-11 h-11 rounded-lg flex flex-row justify-center items-center select-none cursor-pointer z-2`}
+                      className={`${phone && !isLoading ? "bg-primary-blue hover:bg-primary-blue/90" : error && !isLoading ? "bg-primary-red hover:bg-primary-red/90" : "bg-primary-orange hover:bg-primary-orange/90"} w-11 h-11 rounded-lg flex flex-row justify-center items-center select-none cursor-pointer hover:bg-current/90 z-2`}
                       rel="noopener"
                       href={
                         phone && !isLoading ? `${"tel:" + phone}` : undefined
