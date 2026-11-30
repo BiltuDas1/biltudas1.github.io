@@ -37,7 +37,7 @@ export default function SelectedProjects({
         ))}
       </div>
       <div className="flex flex-row justify-center">
-        <button className="h-12 w-33 font-quicksand font-bold text-lg border border-secondary-light rounded-sm">
+        <button className="h-12 w-33 font-quicksand font-bold text-lg border border-secondary-light rounded-sm cursor-pointer hover:border-secondary-light/60">
           Show More
         </button>
       </div>

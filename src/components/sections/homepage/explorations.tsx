@@ -33,7 +33,7 @@ export default function Explorations({
         ))}
       </div>
       <div className="flex flex-row justify-center">
-        <button className="h-12 w-42 font-quicksand font-bold text-lg border border-secondary-light rounded-sm">
+        <button className="h-12 w-42 font-quicksand font-bold text-lg border border-secondary-light rounded-sm cursor-pointer hover:border-secondary-light/60">
           All explorations
         </button>
       </div>

@@ -10,7 +10,7 @@ interface __BaseEnv_Env {
 }
 declare namespace Cloudflare {
 	interface GlobalProps {
-		mainModule: typeof import("./src/index");
+		mainModule: typeof import('./src/index');
 	}
 	interface Env extends __BaseEnv_Env {}
 }
@@ -19,29 +19,31 @@ type StringifyValues<EnvType extends Record<string, unknown>> = {
 	[Binding in keyof EnvType]: EnvType[Binding] extends string ? EnvType[Binding] : string;
 };
 declare namespace NodeJS {
-	interface ProcessEnv extends StringifyValues<Pick<Cloudflare.Env, "INFISICAL_CLIENT_ID" | "INFISICAL_CLIENT_SECRET" | "INFISICAL_PROJECT_ID" | "ALLOWED_ORIGINS">> {}
+	interface ProcessEnv extends StringifyValues<
+		Pick<Cloudflare.Env, 'INFISICAL_CLIENT_ID' | 'INFISICAL_CLIENT_SECRET' | 'INFISICAL_PROJECT_ID' | 'ALLOWED_ORIGINS'>
+	> {}
 }
-declare module "*.txt" {
+declare module '*.txt' {
 	const value: string;
 	export default value;
 }
-declare module "*.html" {
+declare module '*.html' {
 	const value: string;
 	export default value;
 }
-declare module "*.sql" {
+declare module '*.sql' {
 	const value: string;
 	export default value;
 }
-declare module "*.bin" {
+declare module '*.bin' {
 	const value: ArrayBuffer;
 	export default value;
 }
-declare module "*.wasm" {
+declare module '*.wasm' {
 	const value: WebAssembly.Module;
 	export default value;
 }
-declare module "*.wasm?module" {
+declare module '*.wasm?module' {
 	const value: WebAssembly.Module;
 	export default value;
 }
