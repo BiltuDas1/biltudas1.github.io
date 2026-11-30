@@ -4,11 +4,13 @@ import ProjectCard from "../../ui/homepage/projectcard";
 type SelectedProjectsProps = {
   description: string;
   projects: ProjectCardType[];
+  showMore: string;
 };
 
 export default function SelectedProjects({
   description,
   projects,
+  showMore,
 }: SelectedProjectsProps) {
   return (
     <section
@@ -37,9 +39,13 @@ export default function SelectedProjects({
         ))}
       </div>
       <div className="flex flex-row justify-center">
-        <button className="h-12 w-33 font-quicksand font-bold text-lg border border-secondary-light rounded-sm cursor-pointer hover:border-secondary-light/60">
+        <a
+          className="h-12 w-33 font-quicksand font-bold text-lg border border-secondary-light rounded-sm cursor-pointer hover:border-secondary-light/60 flex flex-row justify-center items-center"
+          rel="noopener"
+          href={showMore.length ? showMore : undefined}
+        >
           Show More
-        </button>
+        </a>
       </div>
     </section>
   );

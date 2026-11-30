@@ -132,6 +132,8 @@ export default function Homepage({ loaderData }: Route.ComponentProps) {
   const contact_records = loaderData.contact;
   const phone_number_api = settings["phone_reveal_api"];
   const captcha_sitekey = settings["captcha_site_key"];
+  const project_show_more = settings["more_projects_btn"];
+  const all_explorations = settings["all_explorations_btn"];
 
   return (
     <div className="w-full bg-background relative z-0">
@@ -149,10 +151,12 @@ export default function Homepage({ loaderData }: Route.ComponentProps) {
         <SelectedProjects
           description={projects_description}
           projects={projects_list}
+          showMore={project_show_more}
         />
         <Explorations
           description={explorations_description}
           cards={exploration_cards}
+          allExplorations={all_explorations}
         />
         <Experience cards={experience_cards} />
         <Contact
