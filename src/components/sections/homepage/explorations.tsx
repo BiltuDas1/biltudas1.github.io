@@ -4,11 +4,13 @@ import ExplorationCard from "../../ui/homepage/explorationcard";
 type ExplorationsProps = {
   description: string;
   cards: ExplorationCardType[];
+  allExplorations: string;
 };
 
 export default function Explorations({
   description,
   cards,
+  allExplorations,
 }: ExplorationsProps) {
   return (
     <section
@@ -33,9 +35,13 @@ export default function Explorations({
         ))}
       </div>
       <div className="flex flex-row justify-center">
-        <button className="h-12 w-42 font-quicksand font-bold text-lg border border-secondary-light rounded-sm cursor-pointer hover:border-secondary-light/60">
+        <a
+          className="h-12 w-42 font-quicksand font-bold text-lg border border-secondary-light rounded-sm cursor-pointer hover:border-secondary-light/60 flex flex-row justify-center items-center"
+          rel="noopener"
+          href={allExplorations.length ? allExplorations : undefined}
+        >
           All explorations
-        </button>
+        </a>
       </div>
     </section>
   );
