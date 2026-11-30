@@ -134,6 +134,11 @@ export default function Homepage({ loaderData }: Route.ComponentProps) {
   const captcha_sitekey = settings["captcha_site_key"];
   const project_show_more = settings["more_projects_btn"];
   const all_explorations = settings["all_explorations_btn"];
+  const hero_btn1_caption = settings["hero_btn1_caption"];
+  const hero_btn2_caption = settings["hero_btn2_caption"];
+  const hero_btn1_url = settings["hero_btn1_url"];
+  const hero_btn2_url = settings["hero_btn2_url"];
+  const resume_url = settings["resume_url"];
 
   return (
     <div className="w-full bg-background relative z-0">
@@ -142,11 +147,23 @@ export default function Homepage({ loaderData }: Route.ComponentProps) {
       </div>
 
       <header className="relative z-2 px-30">
-        <Navbar name={name} items={navbar_records} showResume />
+        <Navbar
+          name={name}
+          items={navbar_records}
+          resumeUrl={resume_url}
+          showResume
+        />
       </header>
       <main className="w-full relative z-2 px-30 flex flex-col gap-10">
         <div className="max-w-full h-full mb-30">
-          <Hero heading={hero_heading} description={hero_description} />
+          <Hero
+            heading={hero_heading}
+            description={hero_description}
+            btn1_caption={hero_btn1_caption}
+            btn2_caption={hero_btn2_caption}
+            btn1_url={hero_btn1_url}
+            btn2_url={hero_btn2_url}
+          />
         </div>
         <SelectedProjects
           description={projects_description}
