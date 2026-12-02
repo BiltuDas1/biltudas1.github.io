@@ -2,18 +2,20 @@ type NavbarItemProps = {
   text: string;
   url?: string | null;
   disabled?: boolean;
+  doubleLine?: boolean;
 };
 
 export default function NavbarItem({
   text,
   url,
   disabled = false,
+  doubleLine = true,
 }: NavbarItemProps) {
   return (
     <a
       className={
         disabled
-          ? "line-through decoration-double opacity-50 cursor-not-allowed"
+          ? `line-through ${doubleLine ? "decoration-double" : ""} opacity-50 cursor-not-allowed`
           : "cursor-pointer hover:text-primary-orange hover:font-medium"
       }
       aria-disabled={disabled}

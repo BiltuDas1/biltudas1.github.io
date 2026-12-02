@@ -1,4 +1,6 @@
 import { ArrowUpRight, ChevronRight } from "lucide-react";
+import { useState } from "react";
+import ProjectDetails from "../../sections/homepage/projectdetails";
 
 type ProjectCardProps = {
   name: string;
@@ -19,11 +21,16 @@ export default function ProjectCard({
   deploymentUrl = null,
   sourceCodeUrl = null,
 }: ProjectCardProps) {
+  const [showDetails, setShowDetails] = useState(false);
+
   return (
     <div className="relative w-full h-full xl:h-96 hover:cursor-default group">
       <div className="w-full h-full">
         <img src={thumbnail} className="w-full h-52 xl:h-full object-cover" />
-        <div className="xl:hidden flex flex-row gap-2 items-center font-quicksand">
+        <div
+          className="xl:hidden flex flex-row gap-2 items-center font-quicksand"
+          onClick={() => setShowDetails(true)}
+        >
           <p className="text-base font-bold hover:text-accent-light hover:cursor-pointer">
             {name}
           </p>
@@ -61,7 +68,7 @@ export default function ProjectCard({
           <div className="mt-auto flex flex-row text-white gap-2 text-sm select-none">
             <a
               className={`hover:text-accent-light hover:decoration-accent-light underline underline-offset-2 cursor-pointer ${!caseStudiesUrl && "hidden"}`}
-              href={caseStudiesUrl || "javascript:;"}
+              href={caseStudiesUrl || undefined}
               target="_blank"
               rel="noopener"
             >
@@ -69,7 +76,7 @@ export default function ProjectCard({
             </a>
             <a
               className={`hover:text-accent-light hover:decoration-accent-light underline underline-offset-2 cursor-pointer ${!deploymentUrl && "hidden"}`}
-              href={deploymentUrl || "javascript:;"}
+              href={deploymentUrl || undefined}
               target="_blank"
               rel="noopener"
             >
@@ -77,7 +84,7 @@ export default function ProjectCard({
             </a>
             <a
               className={`hover:text-accent-light hover:decoration-accent-light underline underline-offset-2 cursor-pointer ${!sourceCodeUrl && "hidden"}`}
-              href={sourceCodeUrl || "javascript:;"}
+              href={sourceCodeUrl || undefined}
               target="_blank"
               rel="noopener"
             >
@@ -86,6 +93,18 @@ export default function ProjectCard({
           </div>
         </div>
       </div>
+
+      {/* Only on Mobile */}
+      <ProjectDetails
+        isOpen={showDetails}
+        isOpenFunc={setShowDetails}
+        name={name}
+        domain={domain}
+        overview={overview}
+        caseStudiesUrl={caseStudiesUrl}
+        deploymentUrl={deploymentUrl}
+        sourceCodeUrl={sourceCodeUrl}
+      />
     </div>
   );
 }
