@@ -64,6 +64,13 @@ export default function Experience({ cards }: ExperienceProps) {
             end_date={card.end_date && formatDate(card.end_date)}
             work_summary={card.work_summary}
             selected={selectedId === index}
+            onClick={() => {
+              if (selectedId === index) {
+                setSelectedId(-1);
+              } else {
+                setSelectedId(index);
+              }
+            }}
           />
         ))}
       </div>

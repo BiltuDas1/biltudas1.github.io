@@ -84,12 +84,11 @@ export default function Navbar({
       >
         <ul className="flex flex-col gap-3">
           {items.map((item, index) => (
-            <li className="text-lg">
+            <li className="text-lg" key={index}>
               <NavbarItem
                 text={item.text}
                 url={item.url}
                 disabled={item.disabled}
-                key={index}
               />
             </li>
           ))}
