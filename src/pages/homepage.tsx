@@ -21,6 +21,7 @@ import { asc, desc } from "drizzle-orm";
 import type { ProjectCardType } from "../types/projectcard";
 import type { NavbarItemType } from "../types/navbaritem";
 import type { ContactCardType } from "../types/contactcard";
+import { useEffect, useState } from "react";
 
 export function meta({ loaderData }: Route.MetaArgs) {
   const settings = loaderData.settings;
@@ -140,13 +141,30 @@ export default function Homepage({ loaderData }: Route.ComponentProps) {
   const hero_btn2_url = settings["hero_btn2_url"];
   const resume_url = settings["resume_url"];
 
+  const [scrolled, setScrolled] = useState(false);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      setScrolled(window.scrollY > 10);
+    };
+
+    window.addEventListener("scroll", handleScroll);
+    handleScroll();
+
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
+
   return (
     <div className="w-full bg-background relative z-0">
       <div className="absolute inset-0 z-1 pointer-events-none hidden xl:flex flex-row justify-end">
         <img src={bgImg} className="w-150 h-screen" />
       </div>
 
-      <header className="relative z-2 px-5 xl:px-30">
+      <header
+        className={`sticky xl:relative top-0 z-10 px-5 xl:px-30 bg-background xl:bg-transparent border-b xl:border-none transition-colors duration-200 ${
+          scrolled ? "border-option-select" : "border-transparent"
+        }`}
+      >
         <Navbar
           name={name}
           items={navbar_records}

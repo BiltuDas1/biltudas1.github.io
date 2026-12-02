@@ -70,6 +70,7 @@ export default function Contact({
           caption="E-mail"
           previewText="hello@biswajitdas.in"
           url="mailto:hello@biswajitdas.in"
+          target="_self"
         />
 
         {showCaptcha ? (
