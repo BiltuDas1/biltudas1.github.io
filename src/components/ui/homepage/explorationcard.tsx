@@ -19,12 +19,12 @@ export default function ExplorationCard({
         target="_blank"
         rel="noopener"
       >
-        <h1 className="font-quicksand font-bold text-2xl text-text-primary group-hover:text-accent-light">
+        <h1 className="font-quicksand font-bold text-lg xl:text-2xl text-text-primary group-hover:text-accent-light">
           {title}
         </h1>
         <ArrowUpRight size={20} className="text-text-ternary" />
       </a>
-      <p className="font-saira font-normal text-lg text-text-secondary cursor-default line-clamp-4">
+      <p className="font-saira font-normal text-base xl:text-lg text-text-secondary cursor-default line-clamp-4">
         {description}
       </p>
     </div>

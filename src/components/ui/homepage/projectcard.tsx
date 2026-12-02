@@ -1,4 +1,4 @@
-import { ChevronRight } from "lucide-react";
+import { ArrowUpRight, ChevronRight } from "lucide-react";
 
 type ProjectCardProps = {
   name: string;
@@ -20,11 +20,17 @@ export default function ProjectCard({
   sourceCodeUrl = null,
 }: ProjectCardProps) {
   return (
-    <div className="relative w-full h-96 hover:cursor-default group">
+    <div className="relative w-full h-full xl:h-96 hover:cursor-default group">
       <div className="w-full h-full">
-        <img src={thumbnail} className="w-full h-full object-cover" />
+        <img src={thumbnail} className="w-full h-52 xl:h-full object-cover" />
+        <div className="xl:hidden flex flex-row gap-2 items-center font-quicksand">
+          <p className="text-base font-bold hover:text-accent-light hover:cursor-pointer">
+            {name}
+          </p>
+          <ArrowUpRight size={20} className="text-text-ternary" />
+        </div>
       </div>
-      <div className="absolute top-0 left-0 w-full h-full bg-primary-blue px-16 py-10 opacity-0 transition-opacity duration-300 group-hover:opacity-100">
+      <div className="hidden xl:block absolute top-0 left-0 w-full h-full bg-primary-blue px-16 py-10 opacity-0 transition-opacity duration-300 group-hover:opacity-100">
         <div className="font-saira w-full h-full flex flex-col gap-2">
           <div className="flex flex-row gap-1 items-start">
             <h1 className="uppercase font-bold text-lg underline text-white underline-offset-8 pb-2">

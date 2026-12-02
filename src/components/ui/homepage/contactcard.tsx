@@ -12,18 +12,20 @@ export default function ContactCard({
   url,
 }: ContactCardProps) {
   return (
-    <div className="w-full py-6 px-8 flex flex-row gap-7 border-2 border-text-ternary rounded-xl items-center">
-      <p className="mr-auto text-base text-text-ternary select-none">
-        {caption}
-      </p>
-      <p className="text-lg text-text-primary">{previewText}</p>
+    <div className="w-full py-3.5 xl:py-6 px-4 xl:px-8 flex flex-row gap-7 border xl:border-2 border-text-ternary rounded-lg xl:rounded-xl items-center">
+      <div className="flex flex-col xl:flex-row w-full">
+        <p className="mr-auto text-xs xl:text-base text-text-ternary select-none">
+          {caption}
+        </p>
+        <p className="text-base xl:text-lg text-text-primary">{previewText}</p>
+      </div>
       <a
-        className="bg-primary-blue w-11 h-11 rounded-lg flex flex-row justify-center items-center select-none hover:bg-primary-blue/90"
+        className="bg-primary-blue w-11 h-9 xl:h-10.5 rounded-lg flex flex-row justify-center items-center select-none hover:bg-primary-blue/90"
         target="_blank"
         href={url}
         rel="noopener"
       >
-        <ArrowRight size={24} className="text-white" />
+        <ArrowRight className="size-4 xl:size-6 text-white" />
       </a>
     </div>
   );
