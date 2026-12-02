@@ -58,14 +58,14 @@ export default function Contact({
   }, [phone]);
 
   return (
-    <section className="flex flex-col gap-6">
-      <div className="flex flex-col gap-6">
-        <h1 className="font-quicksand font-bold text-4xl text-text-primary">
+    <section className="flex flex-col gap-4 xl:gap-6 py-8 xl:py-0">
+      <div className="flex flex-col gap-4 xl:gap-6">
+        <h1 className="font-quicksand font-bold text-3xl xl:text-4xl text-text-primary">
           Contact
         </h1>
         <hr className="w-full border-text-secondary" />
       </div>
-      <div className="relative w-full font-saira flex flex-col gap-4">
+      <div className="relative w-full font-saira flex flex-col gap-3 xl:gap-4">
         <ContactCard
           caption="E-mail"
           previewText="hello@biswajitdas.in"
@@ -128,7 +128,7 @@ export default function Contact({
         ) : undefined}
 
         <div
-          className="w-full py-6 px-8 flex flex-row gap-7 border-2 border-text-ternary rounded-xl items-center justify-between"
+          className="w-full py-6 px-8 hidden xl:flex flex-row gap-7 border-2 border-text-ternary rounded-xl items-center justify-between"
           data-nosnippet
         >
           <p className="text-base text-text-ternary select-none">Phone</p>
@@ -159,7 +159,7 @@ export default function Contact({
                         : (error ?? "+91 00000 00000")}
                     </p>
                     <a
-                      className={`${phone && !isLoading ? "bg-primary-blue hover:bg-primary-blue/90" : error && !isLoading ? "bg-primary-red hover:bg-primary-red/90" : "bg-primary-orange hover:bg-primary-orange/90"} w-11 h-11 rounded-lg flex flex-row justify-center items-center select-none cursor-pointer hover:bg-current/90 z-2`}
+                      className={`${phone && !isLoading ? "bg-primary-blue hover:bg-primary-blue/90" : error && !isLoading ? "bg-primary-red hover:bg-primary-red/90" : "bg-primary-orange hover:bg-primary-orange/90"} w-10.5 h-10.5 rounded-lg flex flex-row justify-center items-center select-none cursor-pointer z-2`}
                       rel="noopener"
                       href={
                         phone && !isLoading ? `${"tel:" + phone}` : undefined
@@ -196,6 +196,47 @@ export default function Contact({
               </Tooltip.Root>
             </Tooltip.Provider>
           </div>
+        </div>
+
+        {/* Mobile Only */}
+        <div
+          className="w-full py-3.5 px-4 flex xl:hidden flex-row gap-7 border border-text-ternary rounded-lg items-center"
+          data-nosnippet
+        >
+          <div className="flex flex-col w-full">
+            <p className="mr-auto text-xs text-text-ternary select-none">
+              Phone
+            </p>
+            <p
+              className={`text-base text-text-primary ${phone && !isLoading ? "" : error && !isLoading ? "" : "blur-xs select-none"}`}
+            >
+              {phone
+                ? parsePhoneNumber(phone)?.formatInternational()
+                : (error ?? "+91 00000 00000")}
+            </p>
+          </div>
+          <a
+            className={`${phone && !isLoading ? "bg-primary-blue hover:bg-primary-blue/90" : error && !isLoading ? "bg-primary-red hover:bg-primary-red/90" : "bg-primary-orange hover:bg-primary-orange/90"} w-11 h-9 rounded-lg flex flex-row justify-center items-center select-none cursor-pointer z-2`}
+            rel="noopener"
+            href={phone && !isLoading ? `${"tel:" + phone}` : undefined}
+            onClick={() => {
+              if (phone || isLoading) return;
+              setShowCaptcha(true);
+            }}
+          >
+            {isLoading ? (
+              <Loader
+                size={16}
+                className="text-white animate-[spin_1.2s_linear_infinite]"
+              />
+            ) : phone ? (
+              <ArrowRight size={16} className="text-white" />
+            ) : error ? (
+              <X size={16} className="text-white" />
+            ) : (
+              <Lock size={16} className="text-white" />
+            )}
+          </a>
         </div>
 
         {list.map((item, index) => (

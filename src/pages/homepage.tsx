@@ -142,11 +142,11 @@ export default function Homepage({ loaderData }: Route.ComponentProps) {
 
   return (
     <div className="w-full bg-background relative z-0">
-      <div className="absolute inset-0 z-1 pointer-events-none flex flex-row justify-end">
+      <div className="absolute inset-0 z-1 pointer-events-none hidden xl:flex flex-row justify-end">
         <img src={bgImg} className="w-150 h-screen" />
       </div>
 
-      <header className="relative z-2 px-30">
+      <header className="relative z-2 px-5 xl:px-30">
         <Navbar
           name={name}
           items={navbar_records}
@@ -154,8 +154,8 @@ export default function Homepage({ loaderData }: Route.ComponentProps) {
           showResume
         />
       </header>
-      <main className="w-full relative z-2 px-30 flex flex-col gap-10">
-        <div className="max-w-full h-full mb-30">
+      <main className="w-full relative z-2 px-5 xl:px-30 flex flex-col gap-0 xl:gap-10">
+        <div className="max-w-full h-full xl:mb-30">
           <Hero
             heading={hero_heading}
             description={hero_description}
@@ -182,8 +182,8 @@ export default function Homepage({ loaderData }: Route.ComponentProps) {
           list={contact_records}
         />
       </main>
-      <footer className="w-full relative z-2 px-30 select-none">
-        <p className="font-saira font-normal text-base text-text-ternary text-center py-6">
+      <footer className="w-full relative z-2 px-5 xl:px-30 select-none">
+        <p className="font-saira font-normal text-sm xl:text-base text-text-ternary text-center pb-8 xl:py-6">
           {year} © {name}
         </p>
       </footer>
