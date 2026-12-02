@@ -67,7 +67,7 @@ export default function ExperienceCardMob({
             <p>{end_date ?? "Present"}</p>
           </div>
         </div>
-        <div>
+        <div className="cursor-pointer">
           {selected ? (
             <ChevronUp size={20} className="text-text-ternary" />
           ) : (

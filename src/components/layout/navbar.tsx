@@ -89,6 +89,7 @@ export default function Navbar({
                 text={item.text}
                 url={item.url}
                 disabled={item.disabled}
+                doubleLine={false}
               />
             </li>
           ))}
