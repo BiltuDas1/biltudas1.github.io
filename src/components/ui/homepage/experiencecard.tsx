@@ -1,4 +1,4 @@
-import { Triangle } from "lucide-react";
+import { Play } from "lucide-react";
 
 type ExperienceItemProps = {
   name: string;
@@ -32,9 +32,9 @@ function ExperienceSummary({ summaries }: ExperienceSummaryProps) {
     <ul className="font-saira font-normal text-text-secondary text-lg flex flex-col gap-4">
       {summaries.map((summary, index) => (
         <li className="flex flex-row gap-4" key={index}>
-          <Triangle
+          <Play
             size={15}
-            className="mt-1 shrink-0 rotate-90 fill-primary-blue stroke-primary-blue select-none"
+            className="mt-1 shrink-0 fill-primary-blue stroke-primary-blue select-none"
           />
           <span className="-mt-0.5">{summary}</span>
         </li>
