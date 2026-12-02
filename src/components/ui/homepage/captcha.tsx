@@ -1,5 +1,6 @@
 import { Turnstile } from "@marsidev/react-turnstile";
 import { useRef } from "react";
+import { createPortal } from "react-dom";
 
 type CaptchaProps = {
   siteKey: string;
@@ -24,9 +25,9 @@ export function Captcha({
 }: CaptchaProps) {
   const message = useRef<HTMLParagraphElement>(null);
 
-  return (
+  return createPortal(
     <div
-      className="fixed top-0 left-0 w-screen h-screen bg-text-primary/70 flex justify-center items-center z-20"
+      className="fixed inset-0 z-9999 bg-text-primary/70 flex justify-center items-center"
       onClick={onUserExit}
     >
       <div
@@ -35,7 +36,7 @@ export function Captcha({
       >
         <Turnstile
           siteKey={siteKey}
-          options={{ action: action }}
+          options={{ action }}
           onSuccess={(token) => {
             onSuccess(token);
             onFinally?.();
@@ -53,13 +54,15 @@ export function Captcha({
               message.current.innerText =
                 "Please wait until verification is complete";
             }
-            if (onWidgetLoad !== undefined) onWidgetLoad(widgetID);
+            onWidgetLoad?.(widgetID);
           }}
         />
+
         <p ref={message} className="cursor-default font-bold font-quicksand">
           Loading Captcha...
         </p>
       </div>
-    </div>
+    </div>,
+    document.body,
   );
 }
