@@ -1,6 +1,6 @@
 import { Turnstile } from "@marsidev/react-turnstile";
 import { useRef } from "react";
-import { createPortal } from "react-dom";
+import { Dialog } from "@base-ui/react/dialog";
 
 type CaptchaProps = {
   siteKey: string;
@@ -25,44 +25,46 @@ export function Captcha({
 }: CaptchaProps) {
   const message = useRef<HTMLParagraphElement>(null);
 
-  return createPortal(
-    <div
-      className="fixed inset-0 z-9999 bg-text-primary/70 flex justify-center items-center"
-      onClick={onUserExit}
-    >
-      <div
-        className="bg-white p-4 flex flex-col items-center select-none"
-        onClick={(event) => event.stopPropagation()}
-      >
-        <Turnstile
-          siteKey={siteKey}
-          options={{ action }}
-          onSuccess={(token) => {
-            onSuccess(token);
-            onFinally?.();
-          }}
-          onError={(error) => {
-            onError?.(error);
-            onFinally?.();
-          }}
-          onExpire={(token) => {
-            onExpire?.(token);
-            onFinally?.();
-          }}
-          onWidgetLoad={(widgetID) => {
-            if (message.current) {
-              message.current.innerText =
-                "Please wait until verification is complete";
-            }
-            onWidgetLoad?.(widgetID);
-          }}
-        />
+  return (
+    <Dialog.Root open onOpenChange={(open) => !open && onUserExit()}>
+      <Dialog.Portal>
+        <Dialog.Backdrop className="fixed inset-0 z-9999 bg-text-primary/70" />
 
-        <p ref={message} className="cursor-default font-bold font-quicksand">
-          Loading Captcha...
-        </p>
-      </div>
-    </div>,
-    document.body,
+        <Dialog.Popup className="fixed left-1/2 top-1/2 z-9999 -translate-x-1/2 -translate-y-1/2 w-max outline-none">
+          <div className="bg-white p-4 flex flex-col items-center select-none">
+            <Turnstile
+              siteKey={siteKey}
+              options={{ action }}
+              onSuccess={(token) => {
+                onSuccess(token);
+                onFinally?.();
+              }}
+              onError={(error) => {
+                onError?.(error);
+                onFinally?.();
+              }}
+              onExpire={(token) => {
+                onExpire?.(token);
+                onFinally?.();
+              }}
+              onWidgetLoad={(widgetID) => {
+                if (message.current) {
+                  message.current.innerText =
+                    "Please wait until verification is complete";
+                }
+                onWidgetLoad?.(widgetID);
+              }}
+            />
+
+            <p
+              ref={message}
+              className="cursor-default font-bold font-quicksand"
+            >
+              Loading Captcha...
+            </p>
+          </div>
+        </Dialog.Popup>
+      </Dialog.Portal>
+    </Dialog.Root>
   );
 }
