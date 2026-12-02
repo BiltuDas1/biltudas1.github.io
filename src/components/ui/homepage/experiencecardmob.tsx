@@ -1,4 +1,4 @@
-import { ChevronDown, ChevronRight } from "lucide-react";
+import { ChevronDown, ChevronRight, ChevronUp } from "lucide-react";
 
 type ExperienceSummaryMobProps = {
   summaries: string[];
@@ -26,6 +26,7 @@ type ExperienceCardMobProps = {
   start_date: string;
   end_date?: string | null;
   work_summary?: string | null;
+  onClick?: () => void;
   selected?: boolean;
 };
 
@@ -33,6 +34,7 @@ export default function ExperienceCardMob({
   role_name,
   company_name,
   start_date,
+  onClick,
   end_date = null,
   work_summary = null,
   selected = false,
@@ -48,6 +50,7 @@ export default function ExperienceCardMob({
   return (
     <div
       className={`px-4 py-3 w-full border ${selected ? "border-primary-blue" : "border-text-secondary"} rounded-lg flex flex-col gap-3`}
+      onClick={onClick}
     >
       <div className="flex flex-row justify-between items-center">
         <div className="flex flex-col gap-0.5">
@@ -65,13 +68,17 @@ export default function ExperienceCardMob({
           </div>
         </div>
         <div>
-          <ChevronDown size={20} className="text-text-ternary" />
+          {selected ? (
+            <ChevronUp size={20} className="text-text-ternary" />
+          ) : (
+            <ChevronDown size={20} className="text-text-ternary" />
+          )}
         </div>
       </div>
       <hr
-        className={`${selected ? "block" : "hidden"} border border-option-select`}
+        className={`${selected ? "block animate-slide-down" : "hidden"} border border-option-select`}
       />
-      <div className={selected ? "block" : "hidden"}>
+      <div className={selected ? "block animate-slide-down" : "hidden"}>
         <ExperienceSummaryMob summaries={summaries} />
       </div>
     </div>
