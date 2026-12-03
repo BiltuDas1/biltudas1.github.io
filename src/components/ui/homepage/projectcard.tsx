@@ -25,17 +25,8 @@ export default function ProjectCard({
 
   return (
     <div className="relative w-full h-full xl:h-96 hover:cursor-default group">
-      <div className="w-full h-full">
-        <img src={thumbnail} className="w-full h-52 xl:h-full object-cover" />
-        <div
-          className="xl:hidden flex flex-row gap-2 items-center font-quicksand"
-          onClick={() => setShowDetails(true)}
-        >
-          <p className="text-base font-bold hover:text-accent-light hover:cursor-pointer">
-            {name}
-          </p>
-          <ArrowUpRight size={20} className="text-text-ternary" />
-        </div>
+      <div className="w-full h-full hidden xl:block">
+        <img src={thumbnail} className="w-full h-full object-cover" />
       </div>
       <div className="hidden xl:block absolute top-0 left-0 w-full h-full bg-primary-blue px-16 py-10 opacity-0 transition-opacity duration-300 group-hover:opacity-100">
         <div className="font-saira w-full h-full flex flex-col gap-2">
@@ -95,6 +86,18 @@ export default function ProjectCard({
       </div>
 
       {/* Only on Mobile */}
+      <div
+        className="w-full h-full flex flex-col xl:hidden cursor-pointer"
+        onClick={() => setShowDetails(true)}
+      >
+        <img src={thumbnail} className="w-full h-52 xl:h-full object-cover" />
+        <div className="xl:hidden flex flex-row gap-2 items-center font-quicksand">
+          <p className="text-base font-bold hover:text-accent-light hover:cursor-pointer">
+            {name}
+          </p>
+          <ArrowUpRight size={20} className="text-text-ternary" />
+        </div>
+      </div>
       <ProjectDetails
         isOpen={showDetails}
         isOpenFunc={setShowDetails}
