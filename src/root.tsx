@@ -8,12 +8,33 @@ import {
 } from "react-router";
 
 import type { Route } from "./+types/root";
+import { getDb } from "./lib/db.server";
+import { useRouteLoaderData } from "react-router";
 
 import "./styles/main.css";
 import "@fontsource-variable/quicksand";
 import "@fontsource-variable/saira";
+import { settings } from "./db/schema";
+import { eq } from "drizzle-orm";
+import GoogleAnalytics from "./components/analytics/google-analytics";
+
+export async function loader() {
+  const db = await getDb();
+
+  const [analyticsSetting] = await db
+    .select({ value: settings.value })
+    .from(settings)
+    .where(eq(settings.key, "google_analytics_tracking_id"))
+    .limit(1);
+
+  return {
+    gaMeasurementId: analyticsSetting?.value ?? null,
+  };
+}
 
 export function Layout({ children }: { children: React.ReactNode }) {
+  const data = useRouteLoaderData<typeof loader>("root");
+
   return (
     <html lang="en">
       <head>
@@ -23,6 +44,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
         <link rel="icon" type="image/x-icon" href="/favicon.ico" />
         <Meta />
         <Links />
+        <GoogleAnalytics measurementId={data?.gaMeasurementId ?? null} />
       </head>
       <body>
         {children}
