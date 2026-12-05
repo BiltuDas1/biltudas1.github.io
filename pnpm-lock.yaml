@@ -6,221 +6,221 @@ importers:
     configDependencies: {}
     packageManagerDependencies:
       pnpm:
-        specifier: 12.23.0
-        version: 12.23.0
+        specifier: 12.26.0
+        version: 12.26.0
 
 packages:
-  "@pnpm/exe.android-arm64@12.23.0":
+  "@pnpm/exe.android-arm64@12.26.0":
     resolution:
       {
-        integrity: sha512-oqZu9yFInENTRA9BKiOnEqOcpr5dNMDbquxq9zKFKJy0nEC385Vw0e4wlsOAlDh90iX94GND6Fc22FVL2O2SmQ==,
+        integrity: sha512-OY1jWzRb3IfN1Z5+IyILgc9LW7M0z5PGGnqrSS3g5f28Eu1g1eKEVlS8wtBfpn4isxtmmYD8xCIfwXZNpdvsbw==,
       }
     cpu: [arm64]
     os: [android]
 
-  "@pnpm/exe.android-x64@12.23.0":
+  "@pnpm/exe.android-x64@12.26.0":
     resolution:
       {
-        integrity: sha512-fQRjE4Wno8ye0lxhYGmyqdcc6tv+tDGktEmgFzffZ7flp4BG/84VtdXn3i/O4BazgMbNuPdbM75aj7uDZwL7GQ==,
+        integrity: sha512-RisG0x6N4iJ0GQ+48BjY83F9vrySNTOzVxvh0r5WMpDZZwvCVLVXYNvuiy/kbLT6Qdeyc6P2JWgWr6wFshY94Q==,
       }
     cpu: [x64]
     os: [android]
 
-  "@pnpm/exe.darwin-arm64@12.23.0":
+  "@pnpm/exe.darwin-arm64@12.26.0":
     resolution:
       {
-        integrity: sha512-ny5+L92frsfyV3/B3zadYQuU5kBV8o2TXB5WnhBUoJ/9Mz32FVglMr8g1HmUc01yfKkjopZ4rmF1G7vs68JxIg==,
+        integrity: sha512-pk0zRMEYZUf63PSn9sc9IQ8tLixHRpAGem34qyKAYtTKELcbufQ2X271MlS6EJbGiciFC21Wea3h3wWBra1vHQ==,
       }
     cpu: [arm64]
     os: [darwin]
 
-  "@pnpm/exe.darwin-x64@12.23.0":
+  "@pnpm/exe.darwin-x64@12.26.0":
     resolution:
       {
-        integrity: sha512-+MNmpJSAzb9yc80d5l4VbZ/3Teh8xtlacATUyTAx6fELUK0xwmgFi05hqzg1sXLdAPij5gcIp82VvrqY5tzPrQ==,
+        integrity: sha512-anyxq5Ew6iNpXYu2h+jW5WeZMPX/kv7TbHLm9k4rnRIb50MNJJfmaoTEKAdDUrO+ny9I2aF5pN/05RuzWPhdbQ==,
       }
     cpu: [x64]
     os: [darwin]
 
-  "@pnpm/exe.freebsd-x64@12.23.0":
+  "@pnpm/exe.freebsd-x64@12.26.0":
     resolution:
       {
-        integrity: sha512-AGfkooje58I9hh4xdSDyZCPLKvjrjuvlkKTK2gsTtj6wfhVTw1jz33wB1XbERt2/0odJdEfgnBPUIdalRnb7Fw==,
+        integrity: sha512-IY70n6CTJv3Dv/pez7irOjAFaWWe+vzKqVbiPRnpEGCheIMwc/58as+jnYeRKlCqmyTncTaVRMhXj/JSUvhJFA==,
       }
     cpu: [x64]
     os: [freebsd]
 
-  "@pnpm/exe.linux-arm64-musl@12.23.0":
+  "@pnpm/exe.linux-arm64-musl@12.26.0":
     resolution:
       {
-        integrity: sha512-C09Z3tFnPz7CYiae326dGlJcRUNCBtlJvMc04S9M8YKACebHHyamxCItLAisvGdHVf1BawtU9shV0FngjYxMwA==,
+        integrity: sha512-46GKcquLpXDdeE3SwEf9yg76fETb6EdA0k62+nGvJZTS4gzpSGn9Bkf956KusALiJvD+NFhyRn9dE5U+xH0XyA==,
       }
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  "@pnpm/exe.linux-arm64@12.23.0":
+  "@pnpm/exe.linux-arm64@12.26.0":
     resolution:
       {
-        integrity: sha512-RLby8T0CIWAbljrbmjaX6S3PYhMHnLbUp+IDcOmZIY1/+wy8hJoQpjMPZlV4VJIGl8lZKUXtxJcLJ2XZ1z2SVw==,
+        integrity: sha512-UrKGXpcTmvm7S8nEMCcJk0nRq/GtuJU+bhYaXtjQ/9nKT9HEINmMLEZJeli9wfgfgr+cWP1hv4SPhgZAOERX/w==,
       }
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  "@pnpm/exe.linux-loong64@12.23.0":
+  "@pnpm/exe.linux-loong64@12.26.0":
     resolution:
       {
-        integrity: sha512-XytxNoKD9/PcugxRHmBptRNDxUYwBtQZwBauJ3lKXFJ3sqHPZSjjFxIMX4HTWQn7FqCVnQlF+tbewjUnvQz0dQ==,
+        integrity: sha512-88idddQ+WUIjGX6ypUqci9ZQuDtDGkEyn76FiCYv1p1gtDj5IpuVDYahmOd2cUwyyXZFXs/UklpTjE4fOPLTTA==,
       }
     cpu: [loong64]
     os: [linux]
     libc: [glibc]
 
-  "@pnpm/exe.linux-ppc64@12.23.0":
+  "@pnpm/exe.linux-ppc64@12.26.0":
     resolution:
       {
-        integrity: sha512-1h9+mBpdmlFA5LW6fAfd5UnLgHakNkEsS1R67mEXY1J6WLLnZcWFJs7Cbde0BD034CRTUa99MaILAuSs2ERf7Q==,
+        integrity: sha512-viCV1LiKWKRKG0OXJV0Sgw6kQ5mm2LpAb2oymCSOP6ASM/AY8yBNYCQP9m9kToI7ajhxRNxqG3YZpuSuxs9/3A==,
       }
     cpu: [ppc64]
     os: [linux]
     libc: [glibc]
 
-  "@pnpm/exe.linux-riscv64@12.23.0":
+  "@pnpm/exe.linux-riscv64@12.26.0":
     resolution:
       {
-        integrity: sha512-SlPz2UxUshIxgyBRKT0PHncYr2pIoFOxf6WR68HCkhGmASGljYlYYwRVfefgoIPM603x4Fcge9/B1Z3aIq1bSQ==,
+        integrity: sha512-8t9RG7Hratl//OFCTYSsRWhykfnlMt+yYmpyr9waaZE9rl9YEJjjn4/OH+H3QxkhrAMfJI0DFdw1yWTXQ3CUfw==,
       }
     cpu: [riscv64]
     os: [linux]
     libc: [glibc]
 
-  "@pnpm/exe.linux-s390x@12.23.0":
+  "@pnpm/exe.linux-s390x@12.26.0":
     resolution:
       {
-        integrity: sha512-Hk8jKY0i9sjyKPJFYC71lu7Mq5ahb5sWT2zCqNxzzBCrivvCqv5GVfZurLETC5TsSusE9TRWFpynLgG+iaXmSA==,
+        integrity: sha512-dnYk5INg16EfkVIP8+SxznEFmtvAHeZZ/bZauUMKUTicSqzq+9gaNZerNaqMImgcn7RwLRQBgq+YO9mWEDTeSw==,
       }
     cpu: [s390x]
     os: [linux]
     libc: [glibc]
 
-  "@pnpm/exe.linux-x64-musl@12.23.0":
+  "@pnpm/exe.linux-x64-musl@12.26.0":
     resolution:
       {
-        integrity: sha512-7+9bD4LBQ5r+7nLnIhDgMnvMm7a7cfc28NogU3NY1sM0+0Jz7K+IwxZb4BJDY/AN1s3F26TgZ3az/bjeCshmXA==,
+        integrity: sha512-erYpcj7GU3NU7++XkszdcCmYSXfED7GqyNJB5Rsfy1vdkO3r82GnAbATibVNITHeLIeJWqcw2Ayf3G2QEiTJKg==,
       }
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  "@pnpm/exe.linux-x64@12.23.0":
+  "@pnpm/exe.linux-x64@12.26.0":
     resolution:
       {
-        integrity: sha512-vu/N1nUJxLA0IIumbxL/rR6leGA+++SQY0XL+5KPJ1O2kyvzJoLQYL1ibLGO7TRqsZ90wclboEdhIIWvr3Qsig==,
+        integrity: sha512-MZiMSTkC8buH3EGfkDootc2WvE/5tUzXhrM6hVcCgDWS7WbU7AefjLAp7hEjBw74E88JXglp7d+A0BSbRt91yA==,
       }
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  "@pnpm/exe.netbsd-x64@12.23.0":
+  "@pnpm/exe.netbsd-x64@12.26.0":
     resolution:
       {
-        integrity: sha512-c85UPtAJfPR5+ghXS8UGRQlgxwqvz2PFaPaEzIVwUdBU+5DB4X2iuMAMlMXWS6hJ/OjqhKM6tpwyEc4Kkz40Fg==,
+        integrity: sha512-ujMZzueds7rfEMDbvexTaLpFTLBdU01H79yMN28RXfnyLb9rDe8uMGLq2QsvuCfFBL21riaEdK7Yolv93/y5aQ==,
       }
     cpu: [x64]
     os: [netbsd]
 
-  "@pnpm/exe.win32-arm64@12.23.0":
+  "@pnpm/exe.win32-arm64@12.26.0":
     resolution:
       {
-        integrity: sha512-lx0B8HPaUEG/ovIC0PmA6HhMhXh6ud0pAWVTDNxZvAfAzuGm0RM78SCT/oBY80lbJnwA9al4sTUroqozZK9hVA==,
+        integrity: sha512-CeNctRVkKRRVGGwJ3Nb9hoyh0P/+ULMBmLsfXUw6AE17hEH0kVSiwdbnZqgy7G0EhYmEuIRAEIUnwRUSX377Vw==,
       }
     cpu: [arm64]
     os: [win32]
 
-  "@pnpm/exe.win32-x64@12.23.0":
+  "@pnpm/exe.win32-x64@12.26.0":
     resolution:
       {
-        integrity: sha512-OnbBaQWQcw31m5APFNKcM8kdmM6H7k8MoaOnA2m1LsWAHX7AZKB5cdJfNwhHGBfkURcwWk1bnMXBdllujMiCFw==,
+        integrity: sha512-p0x3aUOh+4BHLQvvE8DTpCzOYWe9tWdbiqtUwljCSfkXk/OeWTKDlCqzTd3rxAsZhDQkTIULWeMitJZqkWGt6g==,
       }
     cpu: [x64]
     os: [win32]
 
-  pnpm@12.23.0:
+  pnpm@12.26.0:
     resolution:
       {
-        integrity: sha512-AtqU/68TP0YHQyKv5VL5DUC19xriWa77zNrMUIWx1hfpjWXgEx9XSLm2dEWXjuUFXX1ZpHPx7vDVBIVP781ZdQ==,
+        integrity: sha512-W05eCOcD3LyL/gkedH0c9ws0Sdlto5E3sFDLSQTz6qTOPPnkX7CaMpCmTwPY6LNw+VuQ75qTf9APs5+DNINFqQ==,
       }
     engines: { node: ">=18" }
     hasBin: true
 
 snapshots:
-  "@pnpm/exe.android-arm64@12.23.0":
+  "@pnpm/exe.android-arm64@12.26.0":
     optional: true
 
-  "@pnpm/exe.android-x64@12.23.0":
+  "@pnpm/exe.android-x64@12.26.0":
     optional: true
 
-  "@pnpm/exe.darwin-arm64@12.23.0":
+  "@pnpm/exe.darwin-arm64@12.26.0":
     optional: true
 
-  "@pnpm/exe.darwin-x64@12.23.0":
+  "@pnpm/exe.darwin-x64@12.26.0":
     optional: true
 
-  "@pnpm/exe.freebsd-x64@12.23.0":
+  "@pnpm/exe.freebsd-x64@12.26.0":
     optional: true
 
-  "@pnpm/exe.linux-arm64-musl@12.23.0":
+  "@pnpm/exe.linux-arm64-musl@12.26.0":
     optional: true
 
-  "@pnpm/exe.linux-arm64@12.23.0":
+  "@pnpm/exe.linux-arm64@12.26.0":
     optional: true
 
-  "@pnpm/exe.linux-loong64@12.23.0":
+  "@pnpm/exe.linux-loong64@12.26.0":
     optional: true
 
-  "@pnpm/exe.linux-ppc64@12.23.0":
+  "@pnpm/exe.linux-ppc64@12.26.0":
     optional: true
 
-  "@pnpm/exe.linux-riscv64@12.23.0":
+  "@pnpm/exe.linux-riscv64@12.26.0":
     optional: true
 
-  "@pnpm/exe.linux-s390x@12.23.0":
+  "@pnpm/exe.linux-s390x@12.26.0":
     optional: true
 
-  "@pnpm/exe.linux-x64-musl@12.23.0":
+  "@pnpm/exe.linux-x64-musl@12.26.0":
     optional: true
 
-  "@pnpm/exe.linux-x64@12.23.0":
+  "@pnpm/exe.linux-x64@12.26.0":
     optional: true
 
-  "@pnpm/exe.netbsd-x64@12.23.0":
+  "@pnpm/exe.netbsd-x64@12.26.0":
     optional: true
 
-  "@pnpm/exe.win32-arm64@12.23.0":
+  "@pnpm/exe.win32-arm64@12.26.0":
     optional: true
 
-  "@pnpm/exe.win32-x64@12.23.0":
+  "@pnpm/exe.win32-x64@12.26.0":
     optional: true
 
-  pnpm@12.23.0:
+  pnpm@12.26.0:
     optionalDependencies:
-      "@pnpm/exe.android-arm64": 12.23.0
-      "@pnpm/exe.android-x64": 12.23.0
-      "@pnpm/exe.darwin-arm64": 12.23.0
-      "@pnpm/exe.darwin-x64": 12.23.0
-      "@pnpm/exe.freebsd-x64": 12.23.0
-      "@pnpm/exe.linux-arm64": 12.23.0
-      "@pnpm/exe.linux-arm64-musl": 12.23.0
-      "@pnpm/exe.linux-loong64": 12.23.0
-      "@pnpm/exe.linux-ppc64": 12.23.0
-      "@pnpm/exe.linux-riscv64": 12.23.0
-      "@pnpm/exe.linux-s390x": 12.23.0
-      "@pnpm/exe.linux-x64": 12.23.0
-      "@pnpm/exe.linux-x64-musl": 12.23.0
-      "@pnpm/exe.netbsd-x64": 12.23.0
-      "@pnpm/exe.win32-arm64": 12.23.0
-      "@pnpm/exe.win32-x64": 12.23.0
+      "@pnpm/exe.android-arm64": 12.26.0
+      "@pnpm/exe.android-x64": 12.26.0
+      "@pnpm/exe.darwin-arm64": 12.26.0
+      "@pnpm/exe.darwin-x64": 12.26.0
+      "@pnpm/exe.freebsd-x64": 12.26.0
+      "@pnpm/exe.linux-arm64": 12.26.0
+      "@pnpm/exe.linux-arm64-musl": 12.26.0
+      "@pnpm/exe.linux-loong64": 12.26.0
+      "@pnpm/exe.linux-ppc64": 12.26.0
+      "@pnpm/exe.linux-riscv64": 12.26.0
+      "@pnpm/exe.linux-s390x": 12.26.0
+      "@pnpm/exe.linux-x64": 12.26.0
+      "@pnpm/exe.linux-x64-musl": 12.26.0
+      "@pnpm/exe.netbsd-x64": 12.26.0
+      "@pnpm/exe.win32-arm64": 12.26.0
+      "@pnpm/exe.win32-x64": 12.26.0
 
 ---
 lockfileVersion: "9.0"
@@ -241,12 +241,21 @@ importers:
       "@fontsource-variable/saira":
         specifier: ^5.3.0
         version: 5.3.0
+      "@graphql-yoga/plugin-disable-introspection":
+        specifier: ^3.1.1
+        version: 3.1.1(graphql-yoga@6.1.1(graphql@17.1.0))(graphql@17.1.0)
       "@infisical/sdk":
         specifier: ^5.3.1
         version: 5.3.1
       "@marsidev/react-turnstile":
         specifier: ^1.6.3
         version: 1.6.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      "@pothos/core":
+        specifier: ^4.18.1
+        version: 4.18.1(graphql@17.1.0)
+      "@pothos/plugin-scope-auth":
+        specifier: ^4.6.0
+        version: 4.6.0(@pothos/core@4.18.1(graphql@17.1.0))(graphql@17.1.0)
       "@react-router/node":
         specifier: 7.18.7
         version: 7.18.7(react-router@7.18.7(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@6.0.3)
@@ -262,15 +271,30 @@ importers:
       drizzle-orm:
         specifier: ^0.45.4
         version: 0.45.4(@types/pg@8.23.1)(pg@8.23.1)
+      graphql:
+        specifier: ^17.1.0
+        version: 17.1.0
+      graphql-request:
+        specifier: ^7.4.0
+        version: 7.4.0(graphql@17.1.0)
+      graphql-yoga:
+        specifier: ^6.1.1
+        version: 6.1.1(graphql@17.1.0)
       isbot:
         specifier: ^5.2.4
         version: 5.2.4
+      jose:
+        specifier: ^6.2.19
+        version: 6.2.19
       libphonenumber-js:
         specifier: ^1.13.17
         version: 1.13.17
       lucide-react:
         specifier: ^1.79.0
         version: 1.79.0(@types/react@19.3.0)(react@19.3.1)
+      otplib:
+        specifier: ^13.6.0
+        version: 13.6.0
       pg:
         specifier: ^8.23.1
         version: 8.23.1
@@ -888,6 +912,27 @@ packages:
       {
         integrity: sha512-JP7OYH38Q7+pyTAe14raZHLQIK7BDKbdwji+Xi3pcd/6QkJYQH3SX4wu6EplGrGJWRepoNzedfm0G3B9Z4e9Rw==,
       }
+
+  "@envelop/core@6.0.1":
+    resolution:
+      {
+        integrity: sha512-wFH1atHzCeK+iFOpWOdbpybDh9SIujMsLMDxH4WvVGa/SIMZ4ktLxH4/7Zqr9d4pT7O1r6eDQd3j981OfusZtQ==,
+      }
+    engines: { node: ">=22.15.0" }
+
+  "@envelop/instrumentation@2.0.1":
+    resolution:
+      {
+        integrity: sha512-BnHXPcYTGl6bskFwaeOwt7G2KwHhATOMfc2ojMno7QMFKBSxkmPs6o092LDJ+PTNHk7wv4pTIWhP4LsJkvHIew==,
+      }
+    engines: { node: ">=22.15.0" }
+
+  "@envelop/types@6.0.1":
+    resolution:
+      {
+        integrity: sha512-3XOc8X4FRZdKFMmSVDlHJSBIK4jKtzBpnnoKwI7Qoq1k8aqpYHJg2IXnNKpdOubB9xKsWZvIlqSCOWtAg4td+A==,
+      }
+    engines: { node: ">=22.15.0" }
 
   "@esbuild-kit/core-utils@3.3.2":
     resolution:
@@ -1873,6 +1918,12 @@ packages:
       }
     engines: { node: ">=14" }
 
+  "@fastify/busboy@3.2.7":
+    resolution:
+      {
+        integrity: sha512-IVR+ecpSAJX1VOn0VsDccT8dIqgekrpzxgDrZxdZoz+DCYh3OyYyaBS52zsz+qu6ruPeMrFo2fjZoMvp8SLYnQ==,
+      }
+
   "@floating-ui/core@1.8.0":
     resolution:
       {
@@ -1911,6 +1962,92 @@ packages:
       {
         integrity: sha512-C1rm7n1OuEx4Se/SAB/5EeUuCviGFFnYTr5vxuQQm2YIOfgbQWx/P6qqhdXlVCBRm/1UzNWCtDK5jNbVmO6W2w==,
       }
+
+  "@graphql-hive/logger@1.2.0":
+    resolution:
+      {
+        integrity: sha512-ebU1EVSPbd44EAGgyu7G9x9MgE7Pr4naR05d3kfQBnPal/Myqhx1AQqwZ8/DmYJn+vDuIeETOW5IAArSxPFgXQ==,
+      }
+    engines: { node: ">=20.0.0" }
+    peerDependencies:
+      "@logtape/logtape": ^1.2.0 || ^2.0.0
+      pino: ^9.13.0 || ^10.0.0
+      winston: "*"
+    peerDependenciesMeta:
+      "@logtape/logtape":
+        optional: true
+      pino:
+        optional: true
+      winston:
+        optional: true
+
+  "@graphql-tools/executor@4.1.10":
+    resolution:
+      {
+        integrity: sha512-NSkZ4Z5tYy1/UNn9nhGcBZ07KSN5FCEANiVX5dsWWMhB9etsRGJxKs5JRvv5w5TOjFyEJ/E9oGSEPir4E5Zf2A==,
+      }
+    engines: { node: ">=22.18.0" }
+    peerDependencies:
+      graphql: ^16.0.0 || ^17.0.0
+
+  "@graphql-tools/merge@10.0.10":
+    resolution:
+      {
+        integrity: sha512-xtdL8VCbZGbnn2WsYFitkWi1xrnbVpCysovjaUCnZhR3j8pCiQ1KCMdDn8z9lOk+dzCJZpPlAvHr2kICvJ661Q==,
+      }
+    engines: { node: ">=22.18.0" }
+    peerDependencies:
+      graphql: ^16.0.0 || ^17.0.0
+
+  "@graphql-tools/schema@11.0.10":
+    resolution:
+      {
+        integrity: sha512-6jzkaird7rhFR9KDjUXFtGOuAGfOfcFdINCSp5X5AnodImEnC3CYj0+YauYBGmo6jW93lCuIxCKy8jDqzH/drg==,
+      }
+    engines: { node: ">=22.18.0" }
+    peerDependencies:
+      graphql: ^16.0.0 || ^17.0.0
+
+  "@graphql-tools/utils@13.2.3":
+    resolution:
+      {
+        integrity: sha512-QVM62avswur/KjQufsP2XMHw0JxIP60HK0vYOt9XMNzmhyO+QCwuutolivh5LE847blodInrfpIiwkVE4/tigw==,
+      }
+    engines: { node: ">=22.18.0" }
+    peerDependencies:
+      graphql: ^16.0.0 || ^17.0.0
+
+  "@graphql-typed-document-node/core@3.2.0":
+    resolution:
+      {
+        integrity: sha512-mB9oAsNCm9aM3/SOv4YtBMqZbYj10R7dkq8byBqxGY/ncFwhf2oQzMV+LCRlWoDSEBJ3COiR1yeDvMtsoOsuFQ==,
+      }
+    peerDependencies:
+      graphql: ^0.8.0 || ^0.9.0 || ^0.10.0 || ^0.11.0 || ^0.12.0 || ^0.13.0 || ^14.0.0 || ^15.0.0 || ^16.0.0 || ^17.0.0
+
+  "@graphql-yoga/plugin-disable-introspection@3.1.1":
+    resolution:
+      {
+        integrity: sha512-wIUCqXt+lavaw5zlyip0yrDU7/Ddcjoo1sU96JnWsJAwhPaueatbM/csMk/jFp5D4eaKMdTKhQsBhcZI+fYkkg==,
+      }
+    engines: { node: ">=22.15.0" }
+    peerDependencies:
+      graphql: ^16.0.0 || ^17.0.0
+      graphql-yoga: ^6.1.1
+
+  "@graphql-yoga/subscription@6.0.0":
+    resolution:
+      {
+        integrity: sha512-7itRaKCigZXL5gbgtKg8+/xCB2NI5T/1p1yIcAx8fht2nEMmu/2RlQ8xtpsa25xKy/u5h4Y9nDSQo7kV/nCcBg==,
+      }
+    engines: { node: ">=22.15.0" }
+
+  "@graphql-yoga/typed-event-target@4.0.0":
+    resolution:
+      {
+        integrity: sha512-kqe6SXPi91qe5Ql3tB4mnD8SGXhplv5E0SpBG7JDzxDPYfxbDSVuxz/RKn0uAVLw4URkSy2P84LiMd88YxCJBQ==,
+      }
+    engines: { node: ">=22.15.0" }
 
   "@humanfs/core@0.19.2":
     resolution:
@@ -2180,6 +2317,13 @@ packages:
       "@emnapi/core": ^1.7.1 || 2.0.0-beta.2
       "@emnapi/runtime": ^1.7.1 || 2.0.0-beta.2
 
+  "@noble/hashes@2.4.0":
+    resolution:
+      {
+        integrity: sha512-X5XaVWZIBCT7HHZGm5I7ZQXDwLG+bGXuSrMQAW+7Zvl87h1kmc1ZB1VSRJcpUfoUrGQp4Fkoxm5kZ+Ms+aW+eA==,
+      }
+    engines: { node: ">= 20.19.0" }
+
   "@nodelib/fs.scandir@2.1.5":
     resolution:
       {
@@ -2200,6 +2344,42 @@ packages:
         integrity: sha512-oGB+UxlgWcgQkgwo8GcEGwemoTFt3FIO9ababBmaGwXIoBKZ+GTy0pP185beGg7Llih/NSHSV2XAs1lnznocSg==,
       }
     engines: { node: ">= 8" }
+
+  "@otplib/core@13.6.0":
+    resolution:
+      {
+        integrity: sha512-TL6/FKKzR55Vr7zo3YGFtPMCSV3SpYPtuvE3T1XcwjFczD9pHU4dYYQBl0AcNvGcqAt4/fPqhZEFfB2OBcnlPA==,
+      }
+
+  "@otplib/hotp@13.6.0":
+    resolution:
+      {
+        integrity: sha512-oPpaQBkAYjBxAs+FWdGNumsEwWJhIZVcsv0vEi+w4OzzLQ6UDZ2qXZNSeF9NljTj6/8d4e1Z4o6RgJa3aIxAOA==,
+      }
+
+  "@otplib/plugin-base32-scure@13.6.0":
+    resolution:
+      {
+        integrity: sha512-s6uMbj4MBebvAPnBns1y2RhQ765/U04qHlZmFLV02dlD1S06pU46g/7tHX0vkCx5Pnty723loXto/PM5gFEEdg==,
+      }
+
+  "@otplib/plugin-crypto-noble@13.6.0":
+    resolution:
+      {
+        integrity: sha512-m/8mOhtIhsr4zLtb9MlLI6+w7ZNiKSFnT8Dv7eHR9TCyf2Sxva5e+MbV0wONmF7ZLuvo9F3DtzfPjc748PhJcw==,
+      }
+
+  "@otplib/totp@13.6.0":
+    resolution:
+      {
+        integrity: sha512-bMlq0MaUaQE3lOSH352Mrzcwpau5pMf7pMLROS+llk2evpC/sE7SHl9ajBl+PiPnGGb6LGYEjDvKqX8caXkGdw==,
+      }
+
+  "@otplib/uri@13.6.0":
+    resolution:
+      {
+        integrity: sha512-CiLFMONTpCi3ara6yQQX3nlpYhafCALKJweA7+7Z+aDkRrW3QmD5a/9thKmQ0cGp2W70AMG/6BSTy82h74LHRw==,
+      }
 
   "@oxc-parser/binding-android-arm-eabi@0.121.0":
     resolution:
@@ -2593,6 +2773,23 @@ packages:
     cpu: [x64]
     os: [win32]
 
+  "@pothos/core@4.18.1":
+    resolution:
+      {
+        integrity: sha512-BkrVQ9e50jL+hRiR7bF5LVhJ62uzgpMATM4wANsiLQXPCpBCOSw5OTT3cEJYob1j8YaZYJe/gm+2K9O0tPHOEw==,
+      }
+    peerDependencies:
+      graphql: ^16.10.0 || ^17.0.0
+
+  "@pothos/plugin-scope-auth@4.6.0":
+    resolution:
+      {
+        integrity: sha512-/QlNi+qwURA/boqYNbX10gMnZnljKG1V4l9ur1aUR01VtOJ4Wrqseqot8IMuRAw8c7zzqjhMOJSCVwOIRWDc/g==,
+      }
+    peerDependencies:
+      "@pothos/core": "*"
+      graphql: ^16.10.0 || ^17.0.0
+
   "@react-router/dev@7.18.7":
     resolution:
       {
@@ -2637,6 +2834,12 @@ packages:
     resolution:
       {
         integrity: sha512-UfjOXed/DQteaM5VyTfqTeGpHwyL2J5aoRGY6cydip4tt1ehNNeSwuXCC7AEGE0RWBs/7bgKxYkL/B/+UDe4AA==,
+      }
+
+  "@repeaterjs/repeater@3.1.0":
+    resolution:
+      {
+        integrity: sha512-TaoVksZRSx2KWYYpyLQtMQXXeS98VsgZImzW65xmiVgbYhXLk+aEsmzPLirqVuE4/XuUapH2iMtxUzaBNDzdSQ==,
       }
 
   "@rolldown/binding-android-arm-eabi@1.2.19":
@@ -3152,6 +3355,12 @@ packages:
       }
     cpu: [x64]
     os: [win32]
+
+  "@scure/base@2.4.0":
+    resolution:
+      {
+        integrity: sha512-thZ1TuJwFwBblOhgsjDKvvGirBxNp+wSvY/DR6tJBJOTDhdAAcHJ8Vbr2eFnqaxeca4+t0i9KBf+uHYGWwZORg==,
+      }
 
   "@sinclair/typebox@0.25.24":
     resolution:
@@ -4065,6 +4274,48 @@ packages:
       }
     cpu: [x64]
     os: [win32]
+
+  "@whatwg-node/disposablestack@0.1.0":
+    resolution:
+      {
+        integrity: sha512-ok0A9+D+mdeb3w1GNCpVr+2gVVLRWKo9Ywm/whNsoWSNfNg3jNxS0/wUF6NSUYbfOtFGu2wZgJnLjasbaQEfvA==,
+      }
+    engines: { node: ">=22.15.0" }
+
+  "@whatwg-node/events@0.1.2":
+    resolution:
+      {
+        integrity: sha512-ApcWxkrs1WmEMS2CaLLFUEem/49erT3sxIVjpzU5f6zmVcnijtDSrhoK2zVobOIikZJdH63jdAXOrvjf6eOUNQ==,
+      }
+    engines: { node: ">=18.0.0" }
+
+  "@whatwg-node/fetch@0.12.1":
+    resolution:
+      {
+        integrity: sha512-MjSXerFVxhWwPXZMNp4b4Q3WZMEIqzinHVWuH5tF2LNGy4hHypqPJCNpaR6bEZbaGdlH+r5dRAmQ8bxowcetjQ==,
+      }
+    engines: { node: ">=22.15.0" }
+
+  "@whatwg-node/node-fetch@0.9.4":
+    resolution:
+      {
+        integrity: sha512-7jJAjA1HjBXxcIRU6TriphDFKl2X7JajiYTML85oDkKh7dD92H0eypFhzJaOwfERs0ZFjHIL7EeFHnr9TujMIQ==,
+      }
+    engines: { node: ">=22.15.0" }
+
+  "@whatwg-node/promise-helpers@2.0.2":
+    resolution:
+      {
+        integrity: sha512-RKVGTBAuYfObHxUFjlTFmlDndmuXBxkN56yj3z6EQpNpT55R/xaMhTi4+9yXZ5UoDXbKLAsZHCP8ycoWHM/Vdg==,
+      }
+    engines: { node: ">=22.15.0" }
+
+  "@whatwg-node/server@0.13.3":
+    resolution:
+      {
+        integrity: sha512-Q5rweDuJ+ExmykRqnAFXv+V/hC6Rk4lQUsgaiYdmxrxBJqAv6isQtq7GgQyzbcS2VL09Ab4hwHyg8yI7QYrM3Q==,
+      }
+    engines: { node: ">=22.15.0" }
 
   "@workflow/serde@4.1.0-beta.2":
     resolution:
@@ -5273,6 +5524,30 @@ packages:
         integrity: sha512-iuyGF2E4oafQfPsRrG2wtY2ILupMhvtdrhzrxB+0VcjsPpSPttpfYdjnGFGsTi5MaJFjI1jOKHPQ6UTbTj9TAw==,
       }
 
+  graphql-request@7.4.0:
+    resolution:
+      {
+        integrity: sha512-xfr+zFb/QYbs4l4ty0dltqiXIp07U6sl+tOKAb0t50/EnQek6CVVBLjETXi+FghElytvgaAWtIOt3EV7zLzIAQ==,
+      }
+    peerDependencies:
+      graphql: 14 - 16
+
+  graphql-yoga@6.1.1:
+    resolution:
+      {
+        integrity: sha512-N5LXp9W6o0sStOI7ILkhzYr4NSlf1PXgxHFH3/iCqaJDxm+xPT41nYOGtK+3brpUfVmjfDtJk1yd57qLshKj1w==,
+      }
+    engines: { node: ">=22.15.0" }
+    peerDependencies:
+      graphql: ^16.0.0 || ^17.0.0
+
+  graphql@17.1.0:
+    resolution:
+      {
+        integrity: sha512-JKCOa7rSQNrket/JFhuua86hljUO+IIpyUHfKxlKD6FEfbrLX8jc1FDrA0KPKI+s8OspBCF/5npYccAICHXPpQ==,
+      }
+    engines: { node: ^22.0.0 || ^24.0.0 || >=26.0.0 }
+
   has-symbols@1.1.0:
     resolution:
       {
@@ -5500,6 +5775,12 @@ packages:
     resolution:
       {
         integrity: sha512-AMlnetc9+CV9asI19zHmrgS/WYsWUwCn2R7RzlbJWD7F9eWYUTGyBmU9o6PxngtLGOiDGPRu+Uc4fhKzbpteZQ==,
+      }
+
+  jose@6.2.19:
+    resolution:
+      {
+        integrity: sha512-NnThKzdK4dJTUQOBoMB0bF3Xmw4EtbFTo4xzeLaoBwcuOdBVDQcKB3/86DUTWjVMXkZOdaqZVo2OU6DllhS+9Q==,
       }
 
   jose@6.2.3:
@@ -6028,6 +6309,12 @@ packages:
         integrity: sha512-wrAwOeXp1RRMFfQY8Sy7VaGVmPocaLwSFOYCGKSyo8qmJ+/yaafCl5BCA1IQZWqFSRBrKDYFeR9d/VyQzfH/jg==,
       }
     engines: { node: ">= 6.0" }
+
+  otplib@13.6.0:
+    resolution:
+      {
+        integrity: sha512-PCx6+14PYndCRk0G3JuJHmlExzENs43gafqMUVmSFmzMbEweVhBiYcBCL8B32ZMEDPZA4OsMxFEeAob1H+YFZg==,
+      }
 
   oxc-parser@0.121.0:
     resolution:
@@ -6943,6 +7230,12 @@ packages:
     resolution:
       {
         integrity: sha512-7rKUyy33Q1yc98pQ1DAmLtwX109F7TIfWlW1Ydo8Wl1ii1SeHieeh0HHfPeL2fMXK6z0s8ecKs9frCuLJvndBg==,
+      }
+
+  urlpattern-polyfill@10.1.0:
+    resolution:
+      {
+        integrity: sha512-IGjKp/o0NL3Bso1PymYURCJxMPNAf/ILOpendP9f5B6e1rTJgdgiOvgfoT8VxCAdY+Wisb9uhGaJJf3yZ2V9nw==,
       }
 
   use-sync-external-store@1.7.0:
@@ -7863,6 +8156,23 @@ snapshots:
       tslib: 2.9.1
     optional: true
 
+  "@envelop/core@6.0.1":
+    dependencies:
+      "@envelop/instrumentation": 2.0.1
+      "@envelop/types": 6.0.1
+      "@whatwg-node/promise-helpers": 2.0.2
+      tslib: 2.9.1
+
+  "@envelop/instrumentation@2.0.1":
+    dependencies:
+      "@whatwg-node/promise-helpers": 2.0.2
+      tslib: 2.9.1
+
+  "@envelop/types@6.0.1":
+    dependencies:
+      "@whatwg-node/promise-helpers": 2.0.2
+      tslib: 2.9.1
+
   "@esbuild-kit/core-utils@3.3.2":
     dependencies:
       esbuild: 0.18.20
@@ -8210,6 +8520,8 @@ snapshots:
   "@fastify/busboy@2.1.1":
     optional: true
 
+  "@fastify/busboy@3.2.7": {}
+
   "@floating-ui/core@1.8.0":
     dependencies:
       "@floating-ui/utils": 0.2.12
@@ -8230,6 +8542,60 @@ snapshots:
   "@fontsource-variable/quicksand@5.3.0": {}
 
   "@fontsource-variable/saira@5.3.0": {}
+
+  "@graphql-hive/logger@1.2.0": {}
+
+  "@graphql-tools/executor@4.1.10(graphql@17.1.0)":
+    dependencies:
+      "@graphql-tools/utils": 13.2.3(graphql@17.1.0)
+      "@graphql-typed-document-node/core": 3.2.0(graphql@17.1.0)
+      "@repeaterjs/repeater": 3.1.0
+      "@whatwg-node/disposablestack": 0.1.0
+      "@whatwg-node/promise-helpers": 2.0.2
+      graphql: 17.1.0
+      tslib: 2.9.1
+
+  "@graphql-tools/merge@10.0.10(graphql@17.1.0)":
+    dependencies:
+      "@graphql-tools/utils": 13.2.3(graphql@17.1.0)
+      graphql: 17.1.0
+      tslib: 2.9.1
+
+  "@graphql-tools/schema@11.0.10(graphql@17.1.0)":
+    dependencies:
+      "@graphql-tools/merge": 10.0.10(graphql@17.1.0)
+      "@graphql-tools/utils": 13.2.3(graphql@17.1.0)
+      graphql: 17.1.0
+      tslib: 2.9.1
+
+  "@graphql-tools/utils@13.2.3(graphql@17.1.0)":
+    dependencies:
+      "@graphql-typed-document-node/core": 3.2.0(graphql@17.1.0)
+      "@whatwg-node/promise-helpers": 2.0.2
+      graphql: 17.1.0
+      tslib: 2.9.1
+
+  "@graphql-typed-document-node/core@3.2.0(graphql@17.1.0)":
+    dependencies:
+      graphql: 17.1.0
+
+  "@graphql-yoga/plugin-disable-introspection@3.1.1(graphql-yoga@6.1.1(graphql@17.1.0))(graphql@17.1.0)":
+    dependencies:
+      "@whatwg-node/promise-helpers": 2.0.2
+      graphql: 17.1.0
+      graphql-yoga: 6.1.1(graphql@17.1.0)
+
+  "@graphql-yoga/subscription@6.0.0":
+    dependencies:
+      "@graphql-yoga/typed-event-target": 4.0.0
+      "@repeaterjs/repeater": 3.1.0
+      "@whatwg-node/events": 0.1.2
+      tslib: 2.9.1
+
+  "@graphql-yoga/typed-event-target@4.0.0":
+    dependencies:
+      "@repeaterjs/repeater": 3.1.0
+      tslib: 2.9.1
 
   "@humanfs/core@0.19.2":
     dependencies:
@@ -8378,6 +8744,8 @@ snapshots:
       "@tybys/wasm-util": 0.10.5
     optional: true
 
+  "@noble/hashes@2.4.0": {}
+
   "@nodelib/fs.scandir@2.1.5":
     dependencies:
       "@nodelib/fs.stat": 2.0.5
@@ -8389,6 +8757,33 @@ snapshots:
     dependencies:
       "@nodelib/fs.scandir": 2.1.5
       fastq: 1.20.3
+
+  "@otplib/core@13.6.0": {}
+
+  "@otplib/hotp@13.6.0":
+    dependencies:
+      "@otplib/core": 13.6.0
+      "@otplib/uri": 13.6.0
+
+  "@otplib/plugin-base32-scure@13.6.0":
+    dependencies:
+      "@otplib/core": 13.6.0
+      "@scure/base": 2.4.0
+
+  "@otplib/plugin-crypto-noble@13.6.0":
+    dependencies:
+      "@noble/hashes": 2.4.0
+      "@otplib/core": 13.6.0
+
+  "@otplib/totp@13.6.0":
+    dependencies:
+      "@otplib/core": 13.6.0
+      "@otplib/hotp": 13.6.0
+      "@otplib/uri": 13.6.0
+
+  "@otplib/uri@13.6.0":
+    dependencies:
+      "@otplib/core": 13.6.0
 
   "@oxc-parser/binding-android-arm-eabi@0.121.0":
     optional: true
@@ -8527,6 +8922,15 @@ snapshots:
   "@oxc-transform/binding-win32-x64-msvc@0.111.0":
     optional: true
 
+  "@pothos/core@4.18.1(graphql@17.1.0)":
+    dependencies:
+      graphql: 17.1.0
+
+  "@pothos/plugin-scope-auth@4.6.0(@pothos/core@4.18.1(graphql@17.1.0))(graphql@17.1.0)":
+    dependencies:
+      "@pothos/core": 4.18.1(graphql@17.1.0)
+      graphql: 17.1.0
+
   "@react-router/dev@7.18.7(@types/node@24.19.2)(jiti@2.7.0)(lightningcss@1.33.0)(react-router@7.18.7(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(tsx@4.21.0)(typescript@6.0.3)(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.21.0))":
     dependencies:
       "@babel/core": 7.29.13
@@ -8584,6 +8988,8 @@ snapshots:
       typescript: 6.0.3
 
   "@remix-run/node-fetch-server@0.13.3": {}
+
+  "@repeaterjs/repeater@3.1.0": {}
 
   "@rolldown/binding-android-arm-eabi@1.2.19":
     optional: true
@@ -8772,6 +9178,8 @@ snapshots:
 
   "@rollup/rollup-win32-x64-msvc@4.68.8":
     optional: true
+
+  "@scure/base@2.4.0": {}
 
   "@sinclair/typebox@0.25.24":
     optional: true
@@ -9659,6 +10067,39 @@ snapshots:
   "@vercel/vc-native-win32-x64@67.0.0":
     optional: true
 
+  "@whatwg-node/disposablestack@0.1.0":
+    dependencies:
+      "@whatwg-node/promise-helpers": 2.0.2
+      tslib: 2.9.1
+
+  "@whatwg-node/events@0.1.2":
+    dependencies:
+      tslib: 2.9.1
+
+  "@whatwg-node/fetch@0.12.1":
+    dependencies:
+      "@whatwg-node/node-fetch": 0.9.4
+      urlpattern-polyfill: 10.1.0
+
+  "@whatwg-node/node-fetch@0.9.4":
+    dependencies:
+      "@fastify/busboy": 3.2.7
+      "@whatwg-node/disposablestack": 0.1.0
+      "@whatwg-node/promise-helpers": 2.0.2
+      tslib: 2.9.1
+
+  "@whatwg-node/promise-helpers@2.0.2":
+    dependencies:
+      tslib: 2.9.1
+
+  "@whatwg-node/server@0.13.3":
+    dependencies:
+      "@envelop/instrumentation": 2.0.1
+      "@whatwg-node/disposablestack": 0.1.0
+      "@whatwg-node/fetch": 0.12.1
+      "@whatwg-node/promise-helpers": 2.0.2
+      tslib: 2.9.1
+
   "@workflow/serde@4.1.0-beta.2":
     optional: true
 
@@ -10441,6 +10882,33 @@ snapshots:
 
   graceful-fs@4.2.12: {}
 
+  graphql-request@7.4.0(graphql@17.1.0):
+    dependencies:
+      "@graphql-typed-document-node/core": 3.2.0(graphql@17.1.0)
+      graphql: 17.1.0
+
+  graphql-yoga@6.1.1(graphql@17.1.0):
+    dependencies:
+      "@envelop/core": 6.0.1
+      "@envelop/instrumentation": 2.0.1
+      "@graphql-hive/logger": 1.2.0
+      "@graphql-tools/executor": 4.1.10(graphql@17.1.0)
+      "@graphql-tools/schema": 11.0.10(graphql@17.1.0)
+      "@graphql-tools/utils": 13.2.3(graphql@17.1.0)
+      "@graphql-yoga/subscription": 6.0.0
+      "@whatwg-node/fetch": 0.12.1
+      "@whatwg-node/promise-helpers": 2.0.2
+      "@whatwg-node/server": 0.13.3
+      graphql: 17.1.0
+      lru-cache: 10.4.3
+      tslib: 2.9.1
+    transitivePeerDependencies:
+      - "@logtape/logtape"
+      - pino
+      - winston
+
+  graphql@17.1.0: {}
+
   has-symbols@1.1.0: {}
 
   has-tostringtag@1.0.2:
@@ -10550,6 +11018,8 @@ snapshots:
   jose@5.9.6:
     optional: true
 
+  jose@6.2.19: {}
+
   jose@6.2.3:
     optional: true
 
@@ -10658,8 +11128,7 @@ snapshots:
 
   lodash@4.18.1: {}
 
-  lru-cache@10.4.3:
-    optional: true
+  lru-cache@10.4.3: {}
 
   lru-cache@11.5.3: {}
 
@@ -10815,6 +11284,15 @@ snapshots:
 
   os-paths@4.4.0:
     optional: true
+
+  otplib@13.6.0:
+    dependencies:
+      "@otplib/core": 13.6.0
+      "@otplib/hotp": 13.6.0
+      "@otplib/plugin-base32-scure": 13.6.0
+      "@otplib/plugin-crypto-noble": 13.6.0
+      "@otplib/totp": 13.6.0
+      "@otplib/uri": 13.6.0
 
   oxc-parser@0.121.0(@emnapi/core@2.0.0-beta.2)(@emnapi/runtime@2.0.0-beta.2):
     dependencies:
@@ -11441,6 +11919,8 @@ snapshots:
   uri-js@4.4.1:
     dependencies:
       punycode: 2.3.1
+
+  urlpattern-polyfill@10.1.0: {}
 
   use-sync-external-store@1.7.0(react@19.3.1):
     dependencies:
