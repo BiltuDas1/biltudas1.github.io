@@ -20,16 +20,24 @@
     "@base-ui/react": "^1.9.0",
     "@fontsource-variable/quicksand": "^5.3.0",
     "@fontsource-variable/saira": "^5.3.0",
+    "@graphql-yoga/plugin-disable-introspection": "^3.1.1",
     "@infisical/sdk": "^5.3.1",
     "@marsidev/react-turnstile": "^1.6.3",
+    "@pothos/core": "^4.18.1",
+    "@pothos/plugin-scope-auth": "^4.6.0",
     "@react-router/node": "7.18.7",
     "@tailwindcss/vite": "^4.3.5",
     "@vercel/react-router": "1.3.7",
     "axios": "^1.21.1",
     "drizzle-orm": "^0.45.4",
+    "graphql": "^17.1.0",
+    "graphql-request": "^7.4.0",
+    "graphql-yoga": "^6.1.1",
     "isbot": "^5.2.4",
+    "jose": "^6.2.19",
     "libphonenumber-js": "^1.13.17",
     "lucide-react": "^1.79.0",
+    "otplib": "^13.6.0",
     "pg": "^8.23.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
@@ -58,5 +66,5 @@
   "engines": {
     "node": "24.x"
   },
-  "packageManager": "pnpm@12.23.0+sha512.02da94ffaf133f46074322afe552f90d40b5f71ae259aefbccdacc5085b1d617e98d65e0131f5748b9b67445978ee5055d7d59a473f1eef0d504854fefcd5975"
+  "packageManager": "pnpm@12.26.0+sha512.5b4e5e08e703dcbc8bfe091e747d1cf70b3449d96da39137b050cb4904f3eaa4ce3cf9e45fb09a3290a64f03d8e8b370f95b90ef9a937fd00fb39f83348345a9"
 }

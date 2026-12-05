@@ -17,6 +17,7 @@ import "@fontsource-variable/saira";
 import { settings } from "./db/schema";
 import { eq } from "drizzle-orm";
 import GoogleAnalytics from "./components/analytics/google-analytics";
+import { AppToastProvider } from "./components/ui/toast";
 
 export async function loader() {
   const db = await getDb();
@@ -56,7 +57,11 @@ export function Layout({ children }: { children: React.ReactNode }) {
 }
 
 export default function App() {
-  return <Outlet />;
+  return (
+    <AppToastProvider>
+      <Outlet />
+    </AppToastProvider>
+  );
 }
 
 export function ErrorBoundary({ error }: Route.ErrorBoundaryProps) {
