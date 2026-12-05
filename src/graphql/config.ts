@@ -1,6 +1,6 @@
 import { importPKCS8, importSPKI } from "jose";
 import * as crypto from "crypto";
-import { requireEnv } from "./utils/environment";
+import { getSecret } from "../lib/infisical.server";
 
 // JWT Token Expiry
 export const ACCESS_TOKEN_EXPIRY = 900;
@@ -11,7 +11,7 @@ export let EDDSA_PUBLIC_KEY: CryptoKey;
 
 export async function loadEdDSAKey() {
   const private_key_str = Buffer.from(
-    requireEnv("EDDSA_PRIVATE_KEY"),
+    await getSecret("EDDSA_PRIVATE_KEY"),
     "base64",
   ).toString("utf-8");
   EDDSA_PRIVATE_KEY = await importPKCS8(private_key_str, "EdDSA");
