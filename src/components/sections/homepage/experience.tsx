@@ -22,6 +22,7 @@ export default function Experience({ cards }: ExperienceProps) {
 
   return (
     <section
+      id="experience"
       className={`${cards.length == 0 && "hidden"} py-8 xl:py-0 flex flex-col gap-4 xl:gap-6`}
     >
       <h1 className="font-quicksand font-bold text-3xl xl:text-4xl text-text-primary">

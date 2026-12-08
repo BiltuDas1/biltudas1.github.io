@@ -14,6 +14,7 @@ export default function Explorations({
 }: ExplorationsProps) {
   return (
     <section
+      id="explorations"
       className={`${cards.length == 0 && "hidden"} py-8 xl:py-0 w-full flex flex-col gap-4 xl:gap-8`}
     >
       <div className="flex flex-col gap-4">
@@ -36,7 +37,7 @@ export default function Explorations({
       </div>
       <div className="flex flex-row justify-center">
         <a
-          className="px-4 xl:px-5 py-2 xl:py-3 font-quicksand font-bold text-base xl:text-lg border border-secondary-light rounded-sm cursor-pointer hover:border-secondary-light/60 flex flex-row justify-center items-center"
+          className={`${allExplorations.length ? "" : "hidden"} px-4 xl:px-5 py-2 xl:py-3 font-quicksand font-bold text-base xl:text-lg border border-secondary-light rounded-sm cursor-pointer hover:border-secondary-light/60 flex flex-row justify-center items-center`}
           rel="noopener"
           href={allExplorations.length ? allExplorations : undefined}
         >

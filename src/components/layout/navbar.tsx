@@ -90,6 +90,7 @@ export default function Navbar({
                 url={item.url}
                 disabled={item.disabled}
                 doubleLine={false}
+                onClick={() => showMenu(false)}
               />
             </li>
           ))}

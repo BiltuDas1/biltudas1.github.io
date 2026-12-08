@@ -58,7 +58,7 @@ export default function Contact({
   }, [phone]);
 
   return (
-    <section className="flex flex-col gap-4 xl:gap-6 py-8 xl:py-0">
+    <section id="contact" className="flex flex-col gap-4 xl:gap-6 py-8 xl:py-0">
       <div className="flex flex-col gap-4 xl:gap-6">
         <h1 className="font-quicksand font-bold text-3xl xl:text-4xl text-text-primary">
           Contact
