@@ -3,6 +3,7 @@ type NavbarItemProps = {
   url?: string | null;
   disabled?: boolean;
   doubleLine?: boolean;
+  onClick?: () => void;
 };
 
 export default function NavbarItem({
@@ -10,6 +11,7 @@ export default function NavbarItem({
   url,
   disabled = false,
   doubleLine = true,
+  onClick,
 }: NavbarItemProps) {
   return (
     <a
@@ -22,6 +24,7 @@ export default function NavbarItem({
       tabIndex={disabled ? -1 : 0}
       href={!disabled ? url || undefined : undefined}
       rel="noopener"
+      onClick={onClick}
     >
       {text}
     </a>

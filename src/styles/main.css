@@ -9,6 +9,10 @@
   }
 
   html {
-    @apply scrollbar-gutter-stable;
+    @apply scrollbar-gutter-stable scroll-smooth;
+  }
+
+  section[id] {
+    @apply scroll-mt-15 xl:scroll-mt-8;
   }
 }

@@ -16,7 +16,10 @@ export default function Hero({
   btn2_url,
 }: HeroProps) {
   return (
-    <section className="py-6 xl:py-24 w-full xl:w-190 xl:h-133 flex flex-col gap-6 xl:gap-8">
+    <section
+      id="hero"
+      className="py-6 xl:py-24 w-full xl:w-190 xl:h-133 flex flex-col gap-6 xl:gap-8"
+    >
       <h1 className="font-quicksand font-bold text-4xl xl:text-7xl text-text-primary">
         {heading}
       </h1>
